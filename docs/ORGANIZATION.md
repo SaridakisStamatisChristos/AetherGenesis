@@ -1,0 +1,11 @@
+# Campaign C: measuring organization
+
+Four-neighbor toroidal connected components are maximal connected occupied sets. Canonical translation keys minimize over all occupied-cell anchors and preserve orientation. Components larger than 16 cells are counted but excluded from motif identity and tracking; singletons are tracked but excluded from apparent-copy candidates. Links require equal translated sets within one lattice cell per axis and unique mutual adjacency between frames. Ambiguous links are dropped, ambiguous displacement is separately counted. Persistence is measured in frames, not inferred organism lifetimes. Exact shape tracking misses growth, rotation, deformation and large jumps.
+
+RLE cost is a specified row-major fixed-width run-length encoding estimate (initial bit plus one length field per run, with width ceil(log2(N+1))); it can exceed raw length. Variance of aligned dyadic block occupancy measures spatial heterogeneity, not algorithmic complexity. No metric is used as a reward. 
+
+A candidate is an initially unique multi-cell motif whose uniquely matched parent persists while at least one unmatched equal motif appears. This is a conservative observational filter, not sufficient for causal replication. Fragmentation, collisions, independent assembly and coincidence remain alternative explanations. Synthetic positive and negative fixtures validate detection, not biological emergence. 
+
+Pilot: 16x16 torus, 24 steps, 8 fixed seeded laws plus identity, 6 initial seeds, Bernoulli density 0.22. The dynamic arm is compared to independently shuffled frames (exact occupancy, no temporal structure) and a shuffled initial condition evolved under the same law (exact occupancy, valid dynamics). Frame shuffle is not a physical trajectory. These exploratory samples are not independent across time or paired arms; aggregate event counts do not establish significance. No post-selection or adaptation. CI must replay the archived report byte-equivalently as JSON values using the production physics engine and compare to an independent reference step. 
+
+V8 assertions: 196670, including exhaustive connectivity, coverage and adjacency on every 4x4 binary grid. CI adds evidence replay. Campaign B CI runs: 49424145116 and 49424138195.

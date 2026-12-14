@@ -9,16 +9,16 @@ Every gate requires tests, documented assumptions and reproducible evidence. No 
 | A3 | Alternating partition dynamics with inverse | CI verified (Campaign A) |
 | A4 | Structural observables and paired inheritance pilot | CI verified (Campaign A) |
 | A5 | CLI, evidence and cross-platform CI | CI verified (Campaign A) |
-| B1 | Enumerate admissible local rules | V8 verified; CI pending |
-| B2 | Characterize conservation and reversibility | V8 verified; CI pending |
-| B3 | Explore transport and correlation functions | V8 verified; CI pending |
-| B4 | Compare interaction laws and boundary conditions | V8 verified; CI pending |
-| B5 | Physics-model qualification and null tests | V8 verified; CI pending |
-| C1 | Connected component and motif analysis | planned |
-| C2 | Temporal persistence and moving structures | planned |
-| C3 | Compression and multiscale observables | planned |
-| C4 | Replication detection with shuffled controls | planned |
-| C5 | Self-organization qualification | planned |
+| B1 | Enumerate admissible local rules | CI verified (Campaign B) |
+| B2 | Characterize conservation and reversibility | CI verified (Campaign B) |
+| B3 | Explore transport and correlation functions | CI verified (Campaign B) |
+| B4 | Compare interaction laws and boundary conditions | CI verified (Campaign B) |
+| B5 | Physics-model qualification and null tests | CI verified (Campaign B) |
+| C1 | Connected component and motif analysis | V8 verified; CI pending |
+| C2 | Temporal persistence and moving structures | V8 verified; CI pending |
+| C3 | Compression and multiscale observables | V8 verified; CI pending |
+| C4 | Replication detection with shuffled controls | V8 verified; CI pending |
+| C5 | Self-organization qualification | V8 verified; CI pending |
 | D1 | Versioned durable universe checkpoints | planned |
 | D2 | Information-budget constrained inheritance | planned |
 | D3 | Exactly density-matched and randomized controls | planned |

@@ -12,10 +12,16 @@ The model is an even square toroidal binary lattice with alternating 2x2 Margolu
 
 ## Status
 
-Campaign A qualified in GitHub Actions run 49423887319. Campaign B implements exhaustive law census, two boundary conditions, single-particle transport, correlation and null tests; V8 qualification passed and Node CI is pending. Campaigns C–F remain planned. See docs/ROADMAP.md and evidence/foundation.json.
+Campaign A qualified in GitHub Actions run 49423887319. Campaign B implements exhaustive law census, two boundary conditions, single-particle transport, correlation and null tests; CI qualified in runs 49424145116 and 49424138195. Campaign C implements structural measurement, conservative candidate-event detection and paired controls; V8 qualification passed, Node CI pending. Campaigns D–F remain planned. See docs/ROADMAP.md and evidence/foundation.json.
 
 ## Physics experiments
 
     npm run physics
 
 Outputs exact census and exploratory transport/correlation records. Closed boundaries leave unmatched edge cells unchanged; periodic boundaries wrap. Neither is a calibrated model of real physics. See docs/PHYSICS.md.
+
+## Organization experiments
+
+    npm run organization
+
+Measures translation-invariant motifs, exact adjacent-frame links, run-length encoding cost and block variance, and flags apparent-copy events against shuffled controls. See docs/ORGANIZATION.md; no claim of self-replication.

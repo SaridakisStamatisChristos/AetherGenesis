@@ -7,8 +7,9 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node test/qualification.mjs && node test/physics.mjs",
+    "test": "node test/qualification.mjs && node test/physics.mjs && node test/organization.mjs",
     "experiment": "node src/cli.mjs",
-    "physics": "node src/physics-cli.mjs"
+    "physics": "node src/physics-cli.mjs",
+    "organization": "node src/organization-cli.mjs"
   }
 }

@@ -1,0 +1,7713 @@
+{
+  "environment": "V8 with independent reference step; exact CI replay required",
+  "checks": 196670,
+  "report": {
+    "schema": 1,
+    "config": {
+      "size": 16,
+      "steps": 24,
+      "gridSeeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ruleSeeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "density": 0.22
+    },
+    "summary": {
+      "dynamic": {
+        "runs": 48,
+        "meanLongest": 8.458333333333334,
+        "candidateEvents": 98,
+        "candidateCopies": 187,
+        "meanRleRatio": 3.126953125
+      },
+      "shuffledFrames": {
+        "runs": 48,
+        "meanLongest": 5.3125,
+        "candidateEvents": 37,
+        "candidateCopies": 86,
+        "meanRleRatio": 3.14306640625
+      },
+      "shuffledInitial": {
+        "runs": 48,
+        "meanLongest": 8.1875,
+        "candidateEvents": 97,
+        "candidateCopies": 213,
+        "meanRleRatio": 3.127685546875
+      }
+    },
+    "rows": [
+      {
+        "law": "identity",
+        "seed": 1,
+        "arm": "dynamic",
+        "occupied": 67,
+        "longest": 25,
+        "movingLinks": 0,
+        "stationaryLinks": 504,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 168,
+        "ambiguousTargets": 168,
+        "final": {
+          "components": 28,
+          "largest": 12,
+          "eligible": 12,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 4,
+            "3": 3,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "12": 1
+          },
+          "runs": 100,
+          "rleBits": 901,
+          "rleRatio": 3.51953125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0516204833984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0128021240234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0027313232421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 1,
+        "arm": "shuffledFrames",
+        "occupied": 67,
+        "longest": 5,
+        "movingLinks": 101,
+        "stationaryLinks": 11,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 67,
+        "ambiguousTargets": 65,
+        "final": {
+          "components": 35,
+          "largest": 9,
+          "eligible": 13,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 6,
+            "3": 3,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "9": 1
+          },
+          "runs": 104,
+          "rleBits": 937,
+          "rleRatio": 3.66015625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0438079833984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0181732177734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0019989013671875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 1,
+        "arm": "shuffledInitial",
+        "occupied": 67,
+        "longest": 25,
+        "movingLinks": 0,
+        "stationaryLinks": 528,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 288,
+        "ambiguousTargets": 288,
+        "final": {
+          "components": 34,
+          "largest": 8,
+          "eligible": 13,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 4,
+            "3": 5,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "8": 1
+          },
+          "runs": 88,
+          "rleBits": 793,
+          "rleRatio": 3.09765625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0496673583984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0088958740234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0004119873046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 2,
+        "arm": "dynamic",
+        "occupied": 62,
+        "longest": 25,
+        "movingLinks": 0,
+        "stationaryLinks": 696,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 144,
+        "ambiguousTargets": 144,
+        "final": {
+          "components": 35,
+          "largest": 7,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 5,
+            "3": 2,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1
+          },
+          "runs": 101,
+          "rleBits": 910,
+          "rleRatio": 3.5546875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04290771484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00872802734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00054931640625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 2,
+        "arm": "shuffledFrames",
+        "occupied": 62,
+        "longest": 6,
+        "movingLinks": 108,
+        "stationaryLinks": 13,
+        "candidateEvents": 2,
+        "candidateCopies": 11,
+        "ambiguousSources": 81,
+        "ambiguousTargets": 67,
+        "final": {
+          "components": 33,
+          "largest": 7,
+          "eligible": 12,
+          "uniqueMotifs": 11,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 4,
+            "3": 4,
+            "4": 2,
+            "6": 1,
+            "7": 1
+          },
+          "runs": 95,
+          "rleBits": 856,
+          "rleRatio": 3.34375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04876708984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01605224609375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00396728515625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 2,
+        "arm": "shuffledInitial",
+        "occupied": 62,
+        "longest": 25,
+        "movingLinks": 0,
+        "stationaryLinks": 672,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 216,
+        "ambiguousTargets": 216,
+        "final": {
+          "components": 37,
+          "largest": 6,
+          "eligible": 12,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 25,
+            "2": 6,
+            "3": 1,
+            "4": 4,
+            "6": 1
+          },
+          "runs": 93,
+          "rleBits": 838,
+          "rleRatio": 3.2734375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04681396484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00970458984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00164794921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 3,
+        "arm": "dynamic",
+        "occupied": 53,
+        "longest": 25,
+        "movingLinks": 0,
+        "stationaryLinks": 576,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 48,
+        "ambiguousTargets": 48,
+        "final": {
+          "components": 26,
+          "largest": 11,
+          "eligible": 9,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 17,
+            "2": 3,
+            "3": 2,
+            "4": 2,
+            "5": 1,
+            "11": 1
+          },
+          "runs": 74,
+          "rleBits": 667,
+          "rleRatio": 2.60546875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0420989990234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0106048583984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0009002685546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 3,
+        "arm": "shuffledFrames",
+        "occupied": 53,
+        "longest": 5,
+        "movingLinks": 106,
+        "stationaryLinks": 17,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 87,
+        "ambiguousTargets": 87,
+        "final": {
+          "components": 29,
+          "largest": 4,
+          "eligible": 13,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 6,
+            "3": 3,
+            "4": 4
+          },
+          "runs": 87,
+          "rleBits": 784,
+          "rleRatio": 3.0625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0381927490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0106048583984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0019989013671875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 3,
+        "arm": "shuffledInitial",
+        "occupied": 53,
+        "longest": 25,
+        "movingLinks": 0,
+        "stationaryLinks": 600,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 168,
+        "ambiguousTargets": 168,
+        "final": {
+          "components": 32,
+          "largest": 5,
+          "eligible": 11,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 6,
+            "3": 2,
+            "4": 1,
+            "5": 2
+          },
+          "runs": 89,
+          "rleBits": 802,
+          "rleRatio": 3.1328125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0381927490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0096282958984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0002899169921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 4,
+        "arm": "dynamic",
+        "occupied": 46,
+        "longest": 25,
+        "movingLinks": 0,
+        "stationaryLinks": 480,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 216,
+        "ambiguousTargets": 216,
+        "final": {
+          "components": 29,
+          "largest": 7,
+          "eligible": 8,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 4,
+            "3": 2,
+            "4": 1,
+            "7": 1
+          },
+          "runs": 72,
+          "rleBits": 649,
+          "rleRatio": 2.53515625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03411865234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00726318359375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00030517578125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 4,
+        "arm": "shuffledFrames",
+        "occupied": 46,
+        "longest": 5,
+        "movingLinks": 127,
+        "stationaryLinks": 14,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 70,
+        "ambiguousTargets": 76,
+        "final": {
+          "components": 25,
+          "largest": 8,
+          "eligible": 11,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 14,
+            "2": 7,
+            "3": 2,
+            "4": 1,
+            "8": 1
+          },
+          "runs": 73,
+          "rleBits": 658,
+          "rleRatio": 2.5703125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04193115234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01165771484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00079345703125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 4,
+        "arm": "shuffledInitial",
+        "occupied": 46,
+        "longest": 25,
+        "movingLinks": 0,
+        "stationaryLinks": 576,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 144,
+        "ambiguousTargets": 144,
+        "final": {
+          "components": 30,
+          "largest": 4,
+          "eligible": 10,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 5,
+            "3": 4,
+            "4": 1
+          },
+          "runs": 71,
+          "rleBits": 640,
+          "rleRatio": 2.5,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04193115234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00579833984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00128173828125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 5,
+        "arm": "dynamic",
+        "occupied": 56,
+        "longest": 25,
+        "movingLinks": 0,
+        "stationaryLinks": 648,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 240,
+        "ambiguousTargets": 240,
+        "final": {
+          "components": 37,
+          "largest": 4,
+          "eligible": 13,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 9,
+            "3": 2,
+            "4": 2
+          },
+          "runs": 95,
+          "rleBits": 856,
+          "rleRatio": 3.34375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0458984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.009765625
+            },
+            {
+              "scale": 8,
+              "variance": 0.0025634765625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 5,
+        "arm": "shuffledFrames",
+        "occupied": 56,
+        "longest": 4,
+        "movingLinks": 102,
+        "stationaryLinks": 12,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 103,
+        "ambiguousTargets": 105,
+        "final": {
+          "components": 24,
+          "largest": 12,
+          "eligible": 12,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 12,
+            "2": 4,
+            "3": 4,
+            "4": 3,
+            "12": 1
+          },
+          "runs": 79,
+          "rleBits": 712,
+          "rleRatio": 2.78125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0517578125
+            },
+            {
+              "scale": 4,
+              "variance": 0.0166015625
+            },
+            {
+              "scale": 8,
+              "variance": 0.0037841796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 5,
+        "arm": "shuffledInitial",
+        "occupied": 56,
+        "longest": 25,
+        "movingLinks": 0,
+        "stationaryLinks": 504,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 144,
+        "ambiguousTargets": 144,
+        "final": {
+          "components": 27,
+          "largest": 7,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 4,
+            "3": 3,
+            "5": 2,
+            "6": 1,
+            "7": 1
+          },
+          "runs": 85,
+          "rleBits": 766,
+          "rleRatio": 2.9921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0478515625
+            },
+            {
+              "scale": 4,
+              "variance": 0.009765625
+            },
+            {
+              "scale": 8,
+              "variance": 0.0045166015625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 6,
+        "arm": "dynamic",
+        "occupied": 59,
+        "longest": 25,
+        "movingLinks": 0,
+        "stationaryLinks": 504,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 288,
+        "ambiguousTargets": 288,
+        "final": {
+          "components": 33,
+          "largest": 7,
+          "eligible": 12,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 6,
+            "3": 2,
+            "4": 2,
+            "5": 1,
+            "7": 1
+          },
+          "runs": 93,
+          "rleBits": 838,
+          "rleRatio": 3.2734375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0474700927734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0149993896484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0051727294921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 6,
+        "arm": "shuffledFrames",
+        "occupied": 59,
+        "longest": 4,
+        "movingLinks": 122,
+        "stationaryLinks": 15,
+        "candidateEvents": 1,
+        "candidateCopies": 2,
+        "ambiguousSources": 67,
+        "ambiguousTargets": 74,
+        "final": {
+          "components": 30,
+          "largest": 11,
+          "eligible": 13,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 17,
+            "2": 8,
+            "3": 3,
+            "6": 1,
+            "11": 1
+          },
+          "runs": 89,
+          "rleBits": 802,
+          "rleRatio": 3.1328125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0533294677734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0140228271484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0007781982421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "identity",
+        "seed": 6,
+        "arm": "shuffledInitial",
+        "occupied": 59,
+        "longest": 25,
+        "movingLinks": 0,
+        "stationaryLinks": 504,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 360,
+        "ambiguousTargets": 360,
+        "final": {
+          "components": 36,
+          "largest": 5,
+          "eligible": 13,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 23,
+            "2": 6,
+            "3": 5,
+            "4": 1,
+            "5": 1
+          },
+          "runs": 94,
+          "rleBits": 847,
+          "rleRatio": 3.30859375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0435638427734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0140228271484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0033416748046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 1,
+        "arm": "dynamic",
+        "occupied": 67,
+        "longest": 5,
+        "movingLinks": 96,
+        "stationaryLinks": 64,
+        "candidateEvents": 6,
+        "candidateCopies": 12,
+        "ambiguousSources": 136,
+        "ambiguousTargets": 139,
+        "final": {
+          "components": 37,
+          "largest": 7,
+          "eligible": 12,
+          "uniqueMotifs": 11,
+          "sizeHistogram": {
+            "1": 25,
+            "2": 4,
+            "3": 3,
+            "4": 2,
+            "5": 2,
+            "7": 1
+          },
+          "runs": 99,
+          "rleBits": 892,
+          "rleRatio": 3.484375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0399017333984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0074310302734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0027313232421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 1,
+        "arm": "shuffledFrames",
+        "occupied": 67,
+        "longest": 5,
+        "movingLinks": 96,
+        "stationaryLinks": 15,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 68,
+        "ambiguousTargets": 71,
+        "final": {
+          "components": 34,
+          "largest": 7,
+          "eligible": 12,
+          "uniqueMotifs": 11,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 4,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 1,
+            "7": 1
+          },
+          "runs": 106,
+          "rleBits": 955,
+          "rleRatio": 3.73046875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0516204833984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0059661865234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0009002685546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 1,
+        "arm": "shuffledInitial",
+        "occupied": 67,
+        "longest": 7,
+        "movingLinks": 112,
+        "stationaryLinks": 67,
+        "candidateEvents": 3,
+        "candidateCopies": 5,
+        "ambiguousSources": 95,
+        "ambiguousTargets": 102,
+        "final": {
+          "components": 37,
+          "largest": 10,
+          "eligible": 10,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 27,
+            "2": 4,
+            "3": 1,
+            "4": 2,
+            "5": 1,
+            "6": 1,
+            "10": 1
+          },
+          "runs": 97,
+          "rleBits": 874,
+          "rleRatio": 3.4140625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0418548583984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0108489990234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0015106201171875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 2,
+        "arm": "dynamic",
+        "occupied": 62,
+        "longest": 6,
+        "movingLinks": 90,
+        "stationaryLinks": 72,
+        "candidateEvents": 3,
+        "candidateCopies": 3,
+        "ambiguousSources": 137,
+        "ambiguousTargets": 140,
+        "final": {
+          "components": 33,
+          "largest": 6,
+          "eligible": 13,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 6,
+            "3": 2,
+            "4": 3,
+            "6": 2
+          },
+          "runs": 106,
+          "rleBits": 955,
+          "rleRatio": 3.73046875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.05072021484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01165771484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00103759765625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 2,
+        "arm": "shuffledFrames",
+        "occupied": 62,
+        "longest": 5,
+        "movingLinks": 104,
+        "stationaryLinks": 10,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 75,
+        "ambiguousTargets": 87,
+        "final": {
+          "components": 31,
+          "largest": 8,
+          "eligible": 12,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 19,
+            "2": 6,
+            "3": 1,
+            "4": 2,
+            "5": 1,
+            "7": 1,
+            "8": 1
+          },
+          "runs": 87,
+          "rleBits": 784,
+          "rleRatio": 3.0625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04290771484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01507568359375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00103759765625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 2,
+        "arm": "shuffledInitial",
+        "occupied": 62,
+        "longest": 9,
+        "movingLinks": 83,
+        "stationaryLinks": 66,
+        "candidateEvents": 2,
+        "candidateCopies": 7,
+        "ambiguousSources": 118,
+        "ambiguousTargets": 117,
+        "final": {
+          "components": 31,
+          "largest": 6,
+          "eligible": 15,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 8,
+            "3": 2,
+            "4": 3,
+            "6": 2
+          },
+          "runs": 96,
+          "rleBits": 865,
+          "rleRatio": 3.37890625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.05072021484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01068115234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00506591796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 3,
+        "arm": "dynamic",
+        "occupied": 53,
+        "longest": 13,
+        "movingLinks": 104,
+        "stationaryLinks": 87,
+        "candidateEvents": 3,
+        "candidateCopies": 4,
+        "ambiguousSources": 119,
+        "ambiguousTargets": 135,
+        "final": {
+          "components": 31,
+          "largest": 6,
+          "eligible": 9,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 4,
+            "3": 1,
+            "4": 2,
+            "6": 2
+          },
+          "runs": 77,
+          "rleBits": 694,
+          "rleRatio": 2.7109375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0518646240234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0145111083984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0011444091796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 3,
+        "arm": "shuffledFrames",
+        "occupied": 53,
+        "longest": 5,
+        "movingLinks": 105,
+        "stationaryLinks": 19,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 77,
+        "ambiguousTargets": 75,
+        "final": {
+          "components": 35,
+          "largest": 4,
+          "eligible": 11,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 5,
+            "3": 5,
+            "4": 1
+          },
+          "runs": 94,
+          "rleBits": 847,
+          "rleRatio": 3.30859375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0342864990234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0120697021484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0027313232421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 3,
+        "arm": "shuffledInitial",
+        "occupied": 53,
+        "longest": 7,
+        "movingLinks": 110,
+        "stationaryLinks": 74,
+        "candidateEvents": 3,
+        "candidateCopies": 8,
+        "ambiguousSources": 78,
+        "ambiguousTargets": 81,
+        "final": {
+          "components": 32,
+          "largest": 6,
+          "eligible": 7,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 25,
+            "2": 2,
+            "4": 2,
+            "5": 2,
+            "6": 1
+          },
+          "runs": 82,
+          "rleBits": 739,
+          "rleRatio": 2.88671875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0381927490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0140228271484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0068817138671875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 4,
+        "arm": "dynamic",
+        "occupied": 46,
+        "longest": 13,
+        "movingLinks": 135,
+        "stationaryLinks": 67,
+        "candidateEvents": 4,
+        "candidateCopies": 7,
+        "ambiguousSources": 111,
+        "ambiguousTargets": 111,
+        "final": {
+          "components": 29,
+          "largest": 5,
+          "eligible": 10,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 19,
+            "2": 7,
+            "3": 1,
+            "5": 2
+          },
+          "runs": 77,
+          "rleBits": 694,
+          "rleRatio": 2.7109375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04193115234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01556396484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00372314453125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 4,
+        "arm": "shuffledFrames",
+        "occupied": 46,
+        "longest": 5,
+        "movingLinks": 101,
+        "stationaryLinks": 11,
+        "candidateEvents": 2,
+        "candidateCopies": 4,
+        "ambiguousSources": 100,
+        "ambiguousTargets": 95,
+        "final": {
+          "components": 29,
+          "largest": 6,
+          "eligible": 8,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 3,
+            "3": 3,
+            "4": 1,
+            "6": 1
+          },
+          "runs": 78,
+          "rleBits": 703,
+          "rleRatio": 2.74609375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03997802734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00628662109375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00128173828125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 4,
+        "arm": "shuffledInitial",
+        "occupied": 46,
+        "longest": 14,
+        "movingLinks": 109,
+        "stationaryLinks": 90,
+        "candidateEvents": 2,
+        "candidateCopies": 8,
+        "ambiguousSources": 122,
+        "ambiguousTargets": 125,
+        "final": {
+          "components": 34,
+          "largest": 5,
+          "eligible": 7,
+          "uniqueMotifs": 5,
+          "sizeHistogram": {
+            "1": 27,
+            "2": 4,
+            "3": 2,
+            "5": 1
+          },
+          "runs": 73,
+          "rleBits": 658,
+          "rleRatio": 2.5703125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03607177734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01068115234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00360107421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 5,
+        "arm": "dynamic",
+        "occupied": 56,
+        "longest": 8,
+        "movingLinks": 105,
+        "stationaryLinks": 63,
+        "candidateEvents": 1,
+        "candidateCopies": 3,
+        "ambiguousSources": 92,
+        "ambiguousTargets": 95,
+        "final": {
+          "components": 31,
+          "largest": 4,
+          "eligible": 14,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 17,
+            "2": 6,
+            "3": 5,
+            "4": 3
+          },
+          "runs": 93,
+          "rleBits": 838,
+          "rleRatio": 3.2734375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0361328125
+            },
+            {
+              "scale": 4,
+              "variance": 0.00634765625
+            },
+            {
+              "scale": 8,
+              "variance": 0.0009765625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 5,
+        "arm": "shuffledFrames",
+        "occupied": 56,
+        "longest": 6,
+        "movingLinks": 103,
+        "stationaryLinks": 17,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 84,
+        "ambiguousTargets": 80,
+        "final": {
+          "components": 31,
+          "largest": 5,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 5,
+            "3": 2,
+            "5": 4
+          },
+          "runs": 89,
+          "rleBits": 802,
+          "rleRatio": 3.1328125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0361328125
+            },
+            {
+              "scale": 4,
+              "variance": 0.00732421875
+            },
+            {
+              "scale": 8,
+              "variance": 0.0013427734375
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 5,
+        "arm": "shuffledInitial",
+        "occupied": 56,
+        "longest": 8,
+        "movingLinks": 101,
+        "stationaryLinks": 73,
+        "candidateEvents": 2,
+        "candidateCopies": 6,
+        "ambiguousSources": 92,
+        "ambiguousTargets": 94,
+        "final": {
+          "components": 31,
+          "largest": 9,
+          "eligible": 10,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 6,
+            "3": 1,
+            "4": 1,
+            "7": 1,
+            "9": 1
+          },
+          "runs": 87,
+          "rleBits": 784,
+          "rleRatio": 3.0625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0400390625
+            },
+            {
+              "scale": 4,
+              "variance": 0.0126953125
+            },
+            {
+              "scale": 8,
+              "variance": 0.00244140625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 6,
+        "arm": "dynamic",
+        "occupied": 59,
+        "longest": 9,
+        "movingLinks": 106,
+        "stationaryLinks": 88,
+        "candidateEvents": 5,
+        "candidateCopies": 10,
+        "ambiguousSources": 103,
+        "ambiguousTargets": 99,
+        "final": {
+          "components": 33,
+          "largest": 7,
+          "eligible": 11,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 5,
+            "3": 3,
+            "4": 1,
+            "7": 2
+          },
+          "runs": 89,
+          "rleBits": 802,
+          "rleRatio": 3.1328125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0513763427734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0091400146484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0037078857421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 6,
+        "arm": "shuffledFrames",
+        "occupied": 59,
+        "longest": 6,
+        "movingLinks": 107,
+        "stationaryLinks": 9,
+        "candidateEvents": 1,
+        "candidateCopies": 2,
+        "ambiguousSources": 67,
+        "ambiguousTargets": 65,
+        "final": {
+          "components": 32,
+          "largest": 9,
+          "eligible": 8,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 2,
+            "3": 2,
+            "4": 1,
+            "6": 2,
+            "9": 1
+          },
+          "runs": 87,
+          "rleBits": 784,
+          "rleRatio": 3.0625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0474700927734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0106048583984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0009002685546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-1",
+        "seed": 6,
+        "arm": "shuffledInitial",
+        "occupied": 59,
+        "longest": 12,
+        "movingLinks": 94,
+        "stationaryLinks": 57,
+        "candidateEvents": 4,
+        "candidateCopies": 9,
+        "ambiguousSources": 123,
+        "ambiguousTargets": 132,
+        "final": {
+          "components": 27,
+          "largest": 8,
+          "eligible": 11,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 3,
+            "3": 1,
+            "4": 5,
+            "6": 1,
+            "8": 1
+          },
+          "runs": 77,
+          "rleBits": 694,
+          "rleRatio": 2.7109375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0455169677734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0110931396484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0001678466796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 1,
+        "arm": "dynamic",
+        "occupied": 67,
+        "longest": 10,
+        "movingLinks": 122,
+        "stationaryLinks": 8,
+        "candidateEvents": 3,
+        "candidateCopies": 6,
+        "ambiguousSources": 87,
+        "ambiguousTargets": 81,
+        "final": {
+          "components": 27,
+          "largest": 18,
+          "eligible": 10,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 4,
+            "3": 3,
+            "4": 1,
+            "5": 1,
+            "7": 1,
+            "18": 1
+          },
+          "runs": 94,
+          "rleBits": 847,
+          "rleRatio": 3.30859375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0535736083984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0181732177734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0062713623046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 1,
+        "arm": "shuffledFrames",
+        "occupied": 67,
+        "longest": 6,
+        "movingLinks": 107,
+        "stationaryLinks": 10,
+        "candidateEvents": 3,
+        "candidateCopies": 8,
+        "ambiguousSources": 80,
+        "ambiguousTargets": 77,
+        "final": {
+          "components": 30,
+          "largest": 10,
+          "eligible": 13,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 17,
+            "2": 6,
+            "3": 2,
+            "4": 2,
+            "5": 1,
+            "9": 1,
+            "10": 1
+          },
+          "runs": 97,
+          "rleBits": 874,
+          "rleRatio": 3.4140625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0555267333984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0079193115234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0018768310546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 1,
+        "arm": "shuffledInitial",
+        "occupied": 67,
+        "longest": 6,
+        "movingLinks": 118,
+        "stationaryLinks": 9,
+        "candidateEvents": 2,
+        "candidateCopies": 5,
+        "ambiguousSources": 129,
+        "ambiguousTargets": 128,
+        "final": {
+          "components": 30,
+          "largest": 11,
+          "eligible": 12,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 18,
+            "2": 5,
+            "3": 1,
+            "4": 2,
+            "5": 1,
+            "6": 2,
+            "11": 1
+          },
+          "runs": 99,
+          "rleBits": 892,
+          "rleRatio": 3.484375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0438079833984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0069427490234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0004119873046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 2,
+        "arm": "dynamic",
+        "occupied": 62,
+        "longest": 12,
+        "movingLinks": 182,
+        "stationaryLinks": 9,
+        "candidateEvents": 2,
+        "candidateCopies": 8,
+        "ambiguousSources": 117,
+        "ambiguousTargets": 110,
+        "final": {
+          "components": 28,
+          "largest": 8,
+          "eligible": 11,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 17,
+            "2": 4,
+            "4": 2,
+            "5": 3,
+            "6": 1,
+            "8": 1
+          },
+          "runs": 89,
+          "rleBits": 802,
+          "rleRatio": 3.1328125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04681396484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01605224609375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00347900390625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 2,
+        "arm": "shuffledFrames",
+        "occupied": 62,
+        "longest": 6,
+        "movingLinks": 100,
+        "stationaryLinks": 10,
+        "candidateEvents": 1,
+        "candidateCopies": 2,
+        "ambiguousSources": 77,
+        "ambiguousTargets": 81,
+        "final": {
+          "components": 29,
+          "largest": 8,
+          "eligible": 15,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 14,
+            "2": 8,
+            "3": 3,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "8": 1
+          },
+          "runs": 95,
+          "rleBits": 856,
+          "rleRatio": 3.34375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04486083984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01312255859375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00006103515625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 2,
+        "arm": "shuffledInitial",
+        "occupied": 62,
+        "longest": 20,
+        "movingLinks": 167,
+        "stationaryLinks": 20,
+        "candidateEvents": 5,
+        "candidateCopies": 13,
+        "ambiguousSources": 95,
+        "ambiguousTargets": 104,
+        "final": {
+          "components": 28,
+          "largest": 9,
+          "eligible": 12,
+          "uniqueMotifs": 11,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 3,
+            "3": 2,
+            "4": 5,
+            "5": 1,
+            "9": 1
+          },
+          "runs": 96,
+          "rleBits": 865,
+          "rleRatio": 3.37890625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04876708984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01116943359375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00250244140625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 3,
+        "arm": "dynamic",
+        "occupied": 53,
+        "longest": 25,
+        "movingLinks": 135,
+        "stationaryLinks": 13,
+        "candidateEvents": 3,
+        "candidateCopies": 4,
+        "ambiguousSources": 91,
+        "ambiguousTargets": 95,
+        "final": {
+          "components": 31,
+          "largest": 4,
+          "eligible": 16,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 15,
+            "2": 11,
+            "3": 4,
+            "4": 1
+          },
+          "runs": 88,
+          "rleBits": 793,
+          "rleRatio": 3.09765625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0362396240234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0047454833984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0007781982421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 3,
+        "arm": "shuffledFrames",
+        "occupied": 53,
+        "longest": 5,
+        "movingLinks": 99,
+        "stationaryLinks": 15,
+        "candidateEvents": 1,
+        "candidateCopies": 2,
+        "ambiguousSources": 97,
+        "ambiguousTargets": 89,
+        "final": {
+          "components": 32,
+          "largest": 5,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 5,
+            "3": 3,
+            "4": 2,
+            "5": 1
+          },
+          "runs": 83,
+          "rleBits": 748,
+          "rleRatio": 2.921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0381927490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0052337646484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0018768310546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 3,
+        "arm": "shuffledInitial",
+        "occupied": 53,
+        "longest": 6,
+        "movingLinks": 144,
+        "stationaryLinks": 13,
+        "candidateEvents": 1,
+        "candidateCopies": 2,
+        "ambiguousSources": 134,
+        "ambiguousTargets": 137,
+        "final": {
+          "components": 28,
+          "largest": 9,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 17,
+            "2": 4,
+            "3": 5,
+            "4": 1,
+            "9": 1
+          },
+          "runs": 83,
+          "rleBits": 748,
+          "rleRatio": 2.921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0460052490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0062103271484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0028533935546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 4,
+        "arm": "dynamic",
+        "occupied": 46,
+        "longest": 16,
+        "movingLinks": 201,
+        "stationaryLinks": 1,
+        "candidateEvents": 2,
+        "candidateCopies": 2,
+        "ambiguousSources": 129,
+        "ambiguousTargets": 132,
+        "final": {
+          "components": 32,
+          "largest": 3,
+          "eligible": 9,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 23,
+            "2": 4,
+            "3": 5
+          },
+          "runs": 79,
+          "rleBits": 712,
+          "rleRatio": 2.78125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03411865234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00921630859375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00006103515625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 4,
+        "arm": "shuffledFrames",
+        "occupied": 46,
+        "longest": 6,
+        "movingLinks": 139,
+        "stationaryLinks": 15,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 80,
+        "ambiguousTargets": 80,
+        "final": {
+          "components": 27,
+          "largest": 5,
+          "eligible": 10,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 17,
+            "2": 6,
+            "3": 1,
+            "4": 1,
+            "5": 2
+          },
+          "runs": 75,
+          "rleBits": 676,
+          "rleRatio": 2.640625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03802490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01361083984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00030517578125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 4,
+        "arm": "shuffledInitial",
+        "occupied": 46,
+        "longest": 10,
+        "movingLinks": 181,
+        "stationaryLinks": 12,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 115,
+        "ambiguousTargets": 118,
+        "final": {
+          "components": 31,
+          "largest": 5,
+          "eligible": 9,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 5,
+            "3": 3,
+            "5": 1
+          },
+          "runs": 75,
+          "rleBits": 676,
+          "rleRatio": 2.640625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03216552734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00482177734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00067138671875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 5,
+        "arm": "dynamic",
+        "occupied": 56,
+        "longest": 8,
+        "movingLinks": 158,
+        "stationaryLinks": 5,
+        "candidateEvents": 1,
+        "candidateCopies": 4,
+        "ambiguousSources": 156,
+        "ambiguousTargets": 150,
+        "final": {
+          "components": 32,
+          "largest": 7,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 4,
+            "3": 4,
+            "4": 2,
+            "7": 1
+          },
+          "runs": 87,
+          "rleBits": 784,
+          "rleRatio": 3.0625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0380859375
+            },
+            {
+              "scale": 4,
+              "variance": 0.005859375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0006103515625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 5,
+        "arm": "shuffledFrames",
+        "occupied": 56,
+        "longest": 4,
+        "movingLinks": 88,
+        "stationaryLinks": 8,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 80,
+        "ambiguousTargets": 89,
+        "final": {
+          "components": 37,
+          "largest": 4,
+          "eligible": 12,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 25,
+            "2": 7,
+            "3": 3,
+            "4": 2
+          },
+          "runs": 99,
+          "rleBits": 892,
+          "rleRatio": 3.484375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0341796875
+            },
+            {
+              "scale": 4,
+              "variance": 0.00634765625
+            },
+            {
+              "scale": 8,
+              "variance": 0.0006103515625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 5,
+        "arm": "shuffledInitial",
+        "occupied": 56,
+        "longest": 11,
+        "movingLinks": 157,
+        "stationaryLinks": 12,
+        "candidateEvents": 2,
+        "candidateCopies": 2,
+        "ambiguousSources": 179,
+        "ambiguousTargets": 183,
+        "final": {
+          "components": 26,
+          "largest": 8,
+          "eligible": 14,
+          "uniqueMotifs": 11,
+          "sizeHistogram": {
+            "1": 12,
+            "2": 5,
+            "3": 6,
+            "4": 2,
+            "8": 1
+          },
+          "runs": 79,
+          "rleBits": 712,
+          "rleRatio": 2.78125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0498046875
+            },
+            {
+              "scale": 4,
+              "variance": 0.01171875
+            },
+            {
+              "scale": 8,
+              "variance": 0.00341796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 6,
+        "arm": "dynamic",
+        "occupied": 59,
+        "longest": 11,
+        "movingLinks": 186,
+        "stationaryLinks": 21,
+        "candidateEvents": 3,
+        "candidateCopies": 5,
+        "ambiguousSources": 98,
+        "ambiguousTargets": 101,
+        "final": {
+          "components": 29,
+          "largest": 9,
+          "eligible": 9,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 3,
+            "3": 1,
+            "4": 1,
+            "5": 2,
+            "7": 1,
+            "9": 1
+          },
+          "runs": 94,
+          "rleBits": 847,
+          "rleRatio": 3.30859375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0611419677734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0164642333984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0054168701171875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 6,
+        "arm": "shuffledFrames",
+        "occupied": 59,
+        "longest": 5,
+        "movingLinks": 108,
+        "stationaryLinks": 20,
+        "candidateEvents": 1,
+        "candidateCopies": 3,
+        "ambiguousSources": 81,
+        "ambiguousTargets": 86,
+        "final": {
+          "components": 39,
+          "largest": 4,
+          "eligible": 12,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 27,
+            "2": 6,
+            "3": 4,
+            "4": 2
+          },
+          "runs": 91,
+          "rleBits": 820,
+          "rleRatio": 3.203125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0357513427734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0101165771484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0015106201171875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-2",
+        "seed": 6,
+        "arm": "shuffledInitial",
+        "occupied": 59,
+        "longest": 8,
+        "movingLinks": 165,
+        "stationaryLinks": 11,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 90,
+        "ambiguousTargets": 94,
+        "final": {
+          "components": 31,
+          "largest": 11,
+          "eligible": 10,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 5,
+            "3": 2,
+            "4": 1,
+            "7": 1,
+            "11": 1
+          },
+          "runs": 88,
+          "rleBits": 793,
+          "rleRatio": 3.09765625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0416107177734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0149993896484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0030975341796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 1,
+        "arm": "dynamic",
+        "occupied": 67,
+        "longest": 6,
+        "movingLinks": 149,
+        "stationaryLinks": 0,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 101,
+        "ambiguousTargets": 89,
+        "final": {
+          "components": 32,
+          "largest": 7,
+          "eligible": 12,
+          "uniqueMotifs": 13,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 2,
+            "3": 4,
+            "4": 3,
+            "6": 2,
+            "7": 1
+          },
+          "runs": 93,
+          "rleBits": 838,
+          "rleRatio": 3.2734375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0516204833984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0088958740234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0071258544921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 1,
+        "arm": "shuffledFrames",
+        "occupied": 67,
+        "longest": 4,
+        "movingLinks": 81,
+        "stationaryLinks": 15,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 63,
+        "ambiguousTargets": 64,
+        "final": {
+          "components": 33,
+          "largest": 11,
+          "eligible": 12,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 6,
+            "3": 1,
+            "5": 4,
+            "11": 1
+          },
+          "runs": 101,
+          "rleBits": 910,
+          "rleRatio": 3.5546875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0457611083984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0103607177734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0002899169921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 1,
+        "arm": "shuffledInitial",
+        "occupied": 67,
+        "longest": 6,
+        "movingLinks": 154,
+        "stationaryLinks": 0,
+        "candidateEvents": 3,
+        "candidateCopies": 5,
+        "ambiguousSources": 72,
+        "ambiguousTargets": 66,
+        "final": {
+          "components": 39,
+          "largest": 7,
+          "eligible": 14,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 25,
+            "2": 9,
+            "3": 1,
+            "4": 1,
+            "5": 2,
+            "7": 1
+          },
+          "runs": 104,
+          "rleBits": 937,
+          "rleRatio": 3.66015625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0399017333984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0103607177734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0023651123046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 2,
+        "arm": "dynamic",
+        "occupied": 62,
+        "longest": 7,
+        "movingLinks": 153,
+        "stationaryLinks": 0,
+        "candidateEvents": 2,
+        "candidateCopies": 9,
+        "ambiguousSources": 71,
+        "ambiguousTargets": 77,
+        "final": {
+          "components": 26,
+          "largest": 9,
+          "eligible": 10,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 3,
+            "3": 2,
+            "5": 1,
+            "6": 1,
+            "7": 2,
+            "9": 1
+          },
+          "runs": 90,
+          "rleBits": 811,
+          "rleRatio": 3.16796875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.06634521484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01751708984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00347900390625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 2,
+        "arm": "shuffledFrames",
+        "occupied": 62,
+        "longest": 6,
+        "movingLinks": 92,
+        "stationaryLinks": 17,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 62,
+        "ambiguousTargets": 71,
+        "final": {
+          "components": 37,
+          "largest": 5,
+          "eligible": 13,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 7,
+            "3": 3,
+            "5": 3
+          },
+          "runs": 99,
+          "rleBits": 892,
+          "rleRatio": 3.484375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04876708984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01019287109375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00274658203125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 2,
+        "arm": "shuffledInitial",
+        "occupied": 62,
+        "longest": 9,
+        "movingLinks": 158,
+        "stationaryLinks": 0,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 85,
+        "ambiguousTargets": 93,
+        "final": {
+          "components": 36,
+          "largest": 5,
+          "eligible": 13,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 23,
+            "2": 5,
+            "3": 4,
+            "4": 3,
+            "5": 1
+          },
+          "runs": 98,
+          "rleBits": 883,
+          "rleRatio": 3.44921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03118896484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00677490234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00311279296875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 3,
+        "arm": "dynamic",
+        "occupied": 53,
+        "longest": 11,
+        "movingLinks": 150,
+        "stationaryLinks": 0,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 80,
+        "ambiguousTargets": 81,
+        "final": {
+          "components": 30,
+          "largest": 7,
+          "eligible": 11,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 19,
+            "2": 8,
+            "4": 1,
+            "7": 2
+          },
+          "runs": 83,
+          "rleBits": 748,
+          "rleRatio": 2.921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0440521240234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0096282958984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0027313232421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 3,
+        "arm": "shuffledFrames",
+        "occupied": 53,
+        "longest": 5,
+        "movingLinks": 110,
+        "stationaryLinks": 13,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 104,
+        "ambiguousTargets": 99,
+        "final": {
+          "components": 35,
+          "largest": 5,
+          "eligible": 9,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 26,
+            "2": 5,
+            "3": 1,
+            "4": 1,
+            "5": 2
+          },
+          "runs": 91,
+          "rleBits": 820,
+          "rleRatio": 3.203125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0381927490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0115814208984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0012664794921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 3,
+        "arm": "shuffledInitial",
+        "occupied": 53,
+        "longest": 12,
+        "movingLinks": 184,
+        "stationaryLinks": 0,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 81,
+        "ambiguousTargets": 85,
+        "final": {
+          "components": 29,
+          "largest": 8,
+          "eligible": 10,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 19,
+            "2": 5,
+            "3": 3,
+            "7": 1,
+            "8": 1
+          },
+          "runs": 74,
+          "rleBits": 667,
+          "rleRatio": 2.60546875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0479583740234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0140228271484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0015106201171875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 4,
+        "arm": "dynamic",
+        "occupied": 46,
+        "longest": 14,
+        "movingLinks": 225,
+        "stationaryLinks": 0,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 87,
+        "ambiguousTargets": 87,
+        "final": {
+          "components": 33,
+          "largest": 5,
+          "eligible": 9,
+          "uniqueMotifs": 5,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 7,
+            "3": 1,
+            "5": 1
+          },
+          "runs": 72,
+          "rleBits": 649,
+          "rleRatio": 2.53515625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03411865234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00872802734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00103759765625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 4,
+        "arm": "shuffledFrames",
+        "occupied": 46,
+        "longest": 6,
+        "movingLinks": 127,
+        "stationaryLinks": 22,
+        "candidateEvents": 3,
+        "candidateCopies": 7,
+        "ambiguousSources": 64,
+        "ambiguousTargets": 65,
+        "final": {
+          "components": 28,
+          "largest": 9,
+          "eligible": 5,
+          "uniqueMotifs": 5,
+          "sizeHistogram": {
+            "1": 23,
+            "2": 2,
+            "4": 1,
+            "6": 1,
+            "9": 1
+          },
+          "runs": 73,
+          "rleBits": 658,
+          "rleRatio": 2.5703125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04193115234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01116943359375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00421142578125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 4,
+        "arm": "shuffledInitial",
+        "occupied": 46,
+        "longest": 9,
+        "movingLinks": 181,
+        "stationaryLinks": 0,
+        "candidateEvents": 3,
+        "candidateCopies": 9,
+        "ambiguousSources": 71,
+        "ambiguousTargets": 75,
+        "final": {
+          "components": 31,
+          "largest": 5,
+          "eligible": 10,
+          "uniqueMotifs": 5,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 8,
+            "4": 1,
+            "5": 1
+          },
+          "runs": 74,
+          "rleBits": 667,
+          "rleRatio": 2.60546875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03411865234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00726318359375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00164794921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 5,
+        "arm": "dynamic",
+        "occupied": 56,
+        "longest": 8,
+        "movingLinks": 149,
+        "stationaryLinks": 0,
+        "candidateEvents": 2,
+        "candidateCopies": 3,
+        "ambiguousSources": 94,
+        "ambiguousTargets": 94,
+        "final": {
+          "components": 30,
+          "largest": 7,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 19,
+            "2": 5,
+            "3": 3,
+            "5": 1,
+            "6": 1,
+            "7": 1
+          },
+          "runs": 83,
+          "rleBits": 748,
+          "rleRatio": 2.921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0537109375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01123046875
+            },
+            {
+              "scale": 8,
+              "variance": 0.0003662109375
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 5,
+        "arm": "shuffledFrames",
+        "occupied": 56,
+        "longest": 4,
+        "movingLinks": 104,
+        "stationaryLinks": 12,
+        "candidateEvents": 1,
+        "candidateCopies": 4,
+        "ambiguousSources": 81,
+        "ambiguousTargets": 79,
+        "final": {
+          "components": 36,
+          "largest": 4,
+          "eligible": 12,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 5,
+            "3": 6,
+            "4": 1
+          },
+          "runs": 91,
+          "rleBits": 820,
+          "rleRatio": 3.203125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0419921875
+            },
+            {
+              "scale": 4,
+              "variance": 0.005859375
+            },
+            {
+              "scale": 8,
+              "variance": 0.000732421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 5,
+        "arm": "shuffledInitial",
+        "occupied": 56,
+        "longest": 7,
+        "movingLinks": 181,
+        "stationaryLinks": 0,
+        "candidateEvents": 2,
+        "candidateCopies": 2,
+        "ambiguousSources": 94,
+        "ambiguousTargets": 107,
+        "final": {
+          "components": 34,
+          "largest": 6,
+          "eligible": 11,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 23,
+            "2": 7,
+            "3": 1,
+            "5": 2,
+            "6": 1
+          },
+          "runs": 83,
+          "rleBits": 748,
+          "rleRatio": 2.921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0517578125
+            },
+            {
+              "scale": 4,
+              "variance": 0.01318359375
+            },
+            {
+              "scale": 8,
+              "variance": 0.000244140625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 6,
+        "arm": "dynamic",
+        "occupied": 59,
+        "longest": 8,
+        "movingLinks": 176,
+        "stationaryLinks": 0,
+        "candidateEvents": 1,
+        "candidateCopies": 2,
+        "ambiguousSources": 93,
+        "ambiguousTargets": 97,
+        "final": {
+          "components": 32,
+          "largest": 12,
+          "eligible": 11,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 5,
+            "3": 4,
+            "4": 1,
+            "12": 1
+          },
+          "runs": 94,
+          "rleBits": 847,
+          "rleRatio": 3.30859375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0455169677734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0081634521484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0016326904296875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 6,
+        "arm": "shuffledFrames",
+        "occupied": 59,
+        "longest": 4,
+        "movingLinks": 100,
+        "stationaryLinks": 16,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 67,
+        "ambiguousTargets": 68,
+        "final": {
+          "components": 33,
+          "largest": 6,
+          "eligible": 13,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 7,
+            "3": 3,
+            "5": 2,
+            "6": 1
+          },
+          "runs": 102,
+          "rleBits": 919,
+          "rleRatio": 3.58984375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0337982177734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0081634521484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0016326904296875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-3",
+        "seed": 6,
+        "arm": "shuffledInitial",
+        "occupied": 59,
+        "longest": 9,
+        "movingLinks": 168,
+        "stationaryLinks": 0,
+        "candidateEvents": 1,
+        "candidateCopies": 6,
+        "ambiguousSources": 79,
+        "ambiguousTargets": 75,
+        "final": {
+          "components": 29,
+          "largest": 6,
+          "eligible": 13,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 5,
+            "3": 4,
+            "5": 3,
+            "6": 1
+          },
+          "runs": 92,
+          "rleBits": 829,
+          "rleRatio": 3.23828125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0455169677734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0135345458984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0050506591796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 1,
+        "arm": "dynamic",
+        "occupied": 67,
+        "longest": 6,
+        "movingLinks": 101,
+        "stationaryLinks": 26,
+        "candidateEvents": 2,
+        "candidateCopies": 4,
+        "ambiguousSources": 118,
+        "ambiguousTargets": 116,
+        "final": {
+          "components": 33,
+          "largest": 10,
+          "eligible": 9,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 1,
+            "3": 4,
+            "4": 1,
+            "5": 1,
+            "10": 2
+          },
+          "runs": 103,
+          "rleBits": 928,
+          "rleRatio": 3.625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0457611083984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0118255615234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0015106201171875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 1,
+        "arm": "shuffledFrames",
+        "occupied": 67,
+        "longest": 5,
+        "movingLinks": 103,
+        "stationaryLinks": 14,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 65,
+        "ambiguousTargets": 64,
+        "final": {
+          "components": 30,
+          "largest": 7,
+          "eligible": 16,
+          "uniqueMotifs": 11,
+          "sizeHistogram": {
+            "1": 14,
+            "2": 8,
+            "3": 2,
+            "4": 3,
+            "5": 1,
+            "7": 2
+          },
+          "runs": 92,
+          "rleBits": 829,
+          "rleRatio": 3.23828125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0496673583984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0123138427734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0028533935546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 1,
+        "arm": "shuffledInitial",
+        "occupied": 67,
+        "longest": 10,
+        "movingLinks": 123,
+        "stationaryLinks": 48,
+        "candidateEvents": 3,
+        "candidateCopies": 6,
+        "ambiguousSources": 126,
+        "ambiguousTargets": 124,
+        "final": {
+          "components": 38,
+          "largest": 10,
+          "eligible": 11,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 27,
+            "2": 7,
+            "3": 1,
+            "5": 1,
+            "8": 1,
+            "10": 1
+          },
+          "runs": 104,
+          "rleBits": 937,
+          "rleRatio": 3.66015625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0359954833984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0088958740234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0029754638671875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 2,
+        "arm": "dynamic",
+        "occupied": 62,
+        "longest": 7,
+        "movingLinks": 119,
+        "stationaryLinks": 32,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 113,
+        "ambiguousTargets": 118,
+        "final": {
+          "components": 35,
+          "largest": 9,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 4,
+            "3": 4,
+            "4": 1,
+            "5": 1,
+            "9": 1
+          },
+          "runs": 96,
+          "rleBits": 865,
+          "rleRatio": 3.37890625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04876708984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01116943359375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00323486328125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 2,
+        "arm": "shuffledFrames",
+        "occupied": 62,
+        "longest": 5,
+        "movingLinks": 109,
+        "stationaryLinks": 11,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 94,
+        "ambiguousTargets": 91,
+        "final": {
+          "components": 38,
+          "largest": 6,
+          "eligible": 9,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 29,
+            "2": 3,
+            "3": 2,
+            "4": 1,
+            "5": 1,
+            "6": 2
+          },
+          "runs": 95,
+          "rleBits": 856,
+          "rleRatio": 3.34375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04681396484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01605224609375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00689697265625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 2,
+        "arm": "shuffledInitial",
+        "occupied": 62,
+        "longest": 9,
+        "movingLinks": 123,
+        "stationaryLinks": 31,
+        "candidateEvents": 3,
+        "candidateCopies": 6,
+        "ambiguousSources": 130,
+        "ambiguousTargets": 133,
+        "final": {
+          "components": 34,
+          "largest": 7,
+          "eligible": 12,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 7,
+            "4": 2,
+            "5": 1,
+            "6": 1,
+            "7": 1
+          },
+          "runs": 95,
+          "rleBits": 856,
+          "rleRatio": 3.34375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03900146484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01019287109375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00201416015625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 3,
+        "arm": "dynamic",
+        "occupied": 53,
+        "longest": 8,
+        "movingLinks": 133,
+        "stationaryLinks": 32,
+        "candidateEvents": 2,
+        "candidateCopies": 3,
+        "ambiguousSources": 114,
+        "ambiguousTargets": 116,
+        "final": {
+          "components": 31,
+          "largest": 5,
+          "eligible": 8,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 23,
+            "2": 1,
+            "3": 2,
+            "4": 3,
+            "5": 2
+          },
+          "runs": 82,
+          "rleBits": 739,
+          "rleRatio": 2.88671875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0460052490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0115814208984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0007781982421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 3,
+        "arm": "shuffledFrames",
+        "occupied": 53,
+        "longest": 6,
+        "movingLinks": 114,
+        "stationaryLinks": 16,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 77,
+        "ambiguousTargets": 75,
+        "final": {
+          "components": 35,
+          "largest": 5,
+          "eligible": 12,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 23,
+            "2": 8,
+            "3": 3,
+            "5": 1
+          },
+          "runs": 85,
+          "rleBits": 766,
+          "rleRatio": 2.9921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0342864990234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0096282958984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0021209716796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 3,
+        "arm": "shuffledInitial",
+        "occupied": 53,
+        "longest": 7,
+        "movingLinks": 141,
+        "stationaryLinks": 44,
+        "candidateEvents": 4,
+        "candidateCopies": 11,
+        "ambiguousSources": 101,
+        "ambiguousTargets": 112,
+        "final": {
+          "components": 27,
+          "largest": 8,
+          "eligible": 13,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 14,
+            "2": 7,
+            "3": 3,
+            "4": 2,
+            "8": 1
+          },
+          "runs": 84,
+          "rleBits": 757,
+          "rleRatio": 2.95703125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0401458740234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0057220458984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0009002685546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 4,
+        "arm": "dynamic",
+        "occupied": 46,
+        "longest": 9,
+        "movingLinks": 152,
+        "stationaryLinks": 33,
+        "candidateEvents": 5,
+        "candidateCopies": 10,
+        "ambiguousSources": 131,
+        "ambiguousTargets": 132,
+        "final": {
+          "components": 34,
+          "largest": 3,
+          "eligible": 10,
+          "uniqueMotifs": 5,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 8,
+            "3": 2
+          },
+          "runs": 80,
+          "rleBits": 721,
+          "rleRatio": 2.81640625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03021240234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00433349609375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00115966796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 4,
+        "arm": "shuffledFrames",
+        "occupied": 46,
+        "longest": 6,
+        "movingLinks": 112,
+        "stationaryLinks": 24,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 79,
+        "ambiguousTargets": 82,
+        "final": {
+          "components": 28,
+          "largest": 6,
+          "eligible": 8,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 3,
+            "3": 3,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 74,
+          "rleBits": 667,
+          "rleRatio": 2.60546875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04388427734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01263427734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00103759765625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 4,
+        "arm": "shuffledInitial",
+        "occupied": 46,
+        "longest": 7,
+        "movingLinks": 131,
+        "stationaryLinks": 42,
+        "candidateEvents": 3,
+        "candidateCopies": 9,
+        "ambiguousSources": 137,
+        "ambiguousTargets": 139,
+        "final": {
+          "components": 32,
+          "largest": 5,
+          "eligible": 8,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 4,
+            "3": 3,
+            "5": 1
+          },
+          "runs": 77,
+          "rleBits": 694,
+          "rleRatio": 2.7109375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03607177734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01165771484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00054931640625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 5,
+        "arm": "dynamic",
+        "occupied": 56,
+        "longest": 10,
+        "movingLinks": 125,
+        "stationaryLinks": 41,
+        "candidateEvents": 3,
+        "candidateCopies": 9,
+        "ambiguousSources": 102,
+        "ambiguousTargets": 116,
+        "final": {
+          "components": 24,
+          "largest": 8,
+          "eligible": 12,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 12,
+            "2": 4,
+            "3": 4,
+            "5": 2,
+            "6": 1,
+            "8": 1
+          },
+          "runs": 85,
+          "rleBits": 766,
+          "rleRatio": 2.9921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0498046875
+            },
+            {
+              "scale": 4,
+              "variance": 0.01953125
+            },
+            {
+              "scale": 8,
+              "variance": 0.007080078125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 5,
+        "arm": "shuffledFrames",
+        "occupied": 56,
+        "longest": 5,
+        "movingLinks": 127,
+        "stationaryLinks": 17,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 75,
+        "ambiguousTargets": 72,
+        "final": {
+          "components": 35,
+          "largest": 5,
+          "eligible": 12,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 23,
+            "2": 7,
+            "3": 2,
+            "4": 2,
+            "5": 1
+          },
+          "runs": 94,
+          "rleBits": 847,
+          "rleRatio": 3.30859375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0341796875
+            },
+            {
+              "scale": 4,
+              "variance": 0.00537109375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0003662109375
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 5,
+        "arm": "shuffledInitial",
+        "occupied": 56,
+        "longest": 11,
+        "movingLinks": 158,
+        "stationaryLinks": 56,
+        "candidateEvents": 3,
+        "candidateCopies": 3,
+        "ambiguousSources": 119,
+        "ambiguousTargets": 110,
+        "final": {
+          "components": 33,
+          "largest": 5,
+          "eligible": 11,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 4,
+            "3": 4,
+            "4": 1,
+            "5": 2
+          },
+          "runs": 89,
+          "rleBits": 802,
+          "rleRatio": 3.1328125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0380859375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0078125
+            },
+            {
+              "scale": 8,
+              "variance": 0.0032958984375
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 6,
+        "arm": "dynamic",
+        "occupied": 59,
+        "longest": 6,
+        "movingLinks": 124,
+        "stationaryLinks": 23,
+        "candidateEvents": 4,
+        "candidateCopies": 6,
+        "ambiguousSources": 123,
+        "ambiguousTargets": 124,
+        "final": {
+          "components": 35,
+          "largest": 6,
+          "eligible": 11,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 6,
+            "3": 1,
+            "4": 2,
+            "6": 2
+          },
+          "runs": 98,
+          "rleBits": 883,
+          "rleRatio": 3.44921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0337982177734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0091400146484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0037078857421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 6,
+        "arm": "shuffledFrames",
+        "occupied": 59,
+        "longest": 4,
+        "movingLinks": 107,
+        "stationaryLinks": 17,
+        "candidateEvents": 1,
+        "candidateCopies": 5,
+        "ambiguousSources": 73,
+        "ambiguousTargets": 73,
+        "final": {
+          "components": 32,
+          "largest": 6,
+          "eligible": 15,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 17,
+            "2": 9,
+            "3": 3,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 89,
+          "rleBits": 802,
+          "rleRatio": 3.1328125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0474700927734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0091400146484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0001678466796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-4",
+        "seed": 6,
+        "arm": "shuffledInitial",
+        "occupied": 59,
+        "longest": 7,
+        "movingLinks": 128,
+        "stationaryLinks": 36,
+        "candidateEvents": 2,
+        "candidateCopies": 5,
+        "ambiguousSources": 127,
+        "ambiguousTargets": 124,
+        "final": {
+          "components": 34,
+          "largest": 6,
+          "eligible": 8,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 26,
+            "2": 2,
+            "3": 1,
+            "4": 1,
+            "5": 2,
+            "6": 2
+          },
+          "runs": 95,
+          "rleBits": 856,
+          "rleRatio": 3.34375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0435638427734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0057220458984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0019989013671875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 1,
+        "arm": "dynamic",
+        "occupied": 67,
+        "longest": 6,
+        "movingLinks": 158,
+        "stationaryLinks": 0,
+        "candidateEvents": 3,
+        "candidateCopies": 8,
+        "ambiguousSources": 113,
+        "ambiguousTargets": 105,
+        "final": {
+          "components": 32,
+          "largest": 9,
+          "eligible": 14,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 18,
+            "2": 8,
+            "3": 2,
+            "4": 1,
+            "7": 2,
+            "9": 1
+          },
+          "runs": 97,
+          "rleBits": 874,
+          "rleRatio": 3.4140625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0418548583984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0079193115234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0033416748046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 1,
+        "arm": "shuffledFrames",
+        "occupied": 67,
+        "longest": 6,
+        "movingLinks": 96,
+        "stationaryLinks": 14,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 84,
+        "ambiguousTargets": 79,
+        "final": {
+          "components": 32,
+          "largest": 7,
+          "eligible": 13,
+          "uniqueMotifs": 11,
+          "sizeHistogram": {
+            "1": 19,
+            "2": 5,
+            "3": 2,
+            "4": 1,
+            "5": 3,
+            "6": 1,
+            "7": 1
+          },
+          "runs": 105,
+          "rleBits": 946,
+          "rleRatio": 3.6953125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0516204833984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0225677490234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0035858154296875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 1,
+        "arm": "shuffledInitial",
+        "occupied": 67,
+        "longest": 6,
+        "movingLinks": 138,
+        "stationaryLinks": 5,
+        "candidateEvents": 4,
+        "candidateCopies": 12,
+        "ambiguousSources": 146,
+        "ambiguousTargets": 153,
+        "final": {
+          "components": 31,
+          "largest": 9,
+          "eligible": 13,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 18,
+            "2": 7,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "8": 1,
+            "9": 1
+          },
+          "runs": 95,
+          "rleBits": 856,
+          "rleRatio": 3.34375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0613861083984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0142669677734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0027313232421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 2,
+        "arm": "dynamic",
+        "occupied": 62,
+        "longest": 6,
+        "movingLinks": 165,
+        "stationaryLinks": 2,
+        "candidateEvents": 2,
+        "candidateCopies": 3,
+        "ambiguousSources": 147,
+        "ambiguousTargets": 155,
+        "final": {
+          "components": 31,
+          "largest": 6,
+          "eligible": 15,
+          "uniqueMotifs": 11,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 6,
+            "3": 6,
+            "4": 1,
+            "6": 2
+          },
+          "runs": 84,
+          "rleBits": 757,
+          "rleRatio": 2.95703125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.05267333984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00970458984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00408935546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 2,
+        "arm": "shuffledFrames",
+        "occupied": 62,
+        "longest": 4,
+        "movingLinks": 107,
+        "stationaryLinks": 11,
+        "candidateEvents": 1,
+        "candidateCopies": 3,
+        "ambiguousSources": 52,
+        "ambiguousTargets": 47,
+        "final": {
+          "components": 31,
+          "largest": 9,
+          "eligible": 14,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 17,
+            "2": 7,
+            "3": 3,
+            "4": 2,
+            "5": 1,
+            "9": 1
+          },
+          "runs": 91,
+          "rleBits": 820,
+          "rleRatio": 3.203125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.05072021484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01019287109375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00323486328125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 2,
+        "arm": "shuffledInitial",
+        "occupied": 62,
+        "longest": 7,
+        "movingLinks": 138,
+        "stationaryLinks": 3,
+        "candidateEvents": 3,
+        "candidateCopies": 8,
+        "ambiguousSources": 153,
+        "ambiguousTargets": 145,
+        "final": {
+          "components": 29,
+          "largest": 7,
+          "eligible": 13,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 6,
+            "3": 2,
+            "4": 1,
+            "5": 1,
+            "6": 2,
+            "7": 1
+          },
+          "runs": 82,
+          "rleBits": 739,
+          "rleRatio": 2.88671875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03509521484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00775146484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00164794921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 3,
+        "arm": "dynamic",
+        "occupied": 53,
+        "longest": 6,
+        "movingLinks": 177,
+        "stationaryLinks": 0,
+        "candidateEvents": 3,
+        "candidateCopies": 6,
+        "ambiguousSources": 187,
+        "ambiguousTargets": 180,
+        "final": {
+          "components": 34,
+          "largest": 8,
+          "eligible": 8,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 26,
+            "2": 4,
+            "3": 1,
+            "4": 2,
+            "8": 1
+          },
+          "runs": 82,
+          "rleBits": 739,
+          "rleRatio": 2.88671875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0420989990234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0110931396484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0005340576171875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 3,
+        "arm": "shuffledFrames",
+        "occupied": 53,
+        "longest": 5,
+        "movingLinks": 112,
+        "stationaryLinks": 24,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 103,
+        "ambiguousTargets": 98,
+        "final": {
+          "components": 26,
+          "largest": 10,
+          "eligible": 9,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 17,
+            "2": 3,
+            "3": 2,
+            "4": 1,
+            "5": 2,
+            "10": 1
+          },
+          "runs": 80,
+          "rleBits": 721,
+          "rleRatio": 2.81640625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0420989990234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0101165771484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0001678466796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 3,
+        "arm": "shuffledInitial",
+        "occupied": 53,
+        "longest": 9,
+        "movingLinks": 143,
+        "stationaryLinks": 2,
+        "candidateEvents": 4,
+        "candidateCopies": 7,
+        "ambiguousSources": 156,
+        "ambiguousTargets": 156,
+        "final": {
+          "components": 27,
+          "largest": 6,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 3,
+            "3": 4,
+            "4": 2,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 78,
+          "rleBits": 703,
+          "rleRatio": 2.74609375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0420989990234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0086517333984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0005340576171875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 4,
+        "arm": "dynamic",
+        "occupied": 46,
+        "longest": 8,
+        "movingLinks": 177,
+        "stationaryLinks": 1,
+        "candidateEvents": 2,
+        "candidateCopies": 4,
+        "ambiguousSources": 147,
+        "ambiguousTargets": 153,
+        "final": {
+          "components": 30,
+          "largest": 4,
+          "eligible": 11,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 19,
+            "2": 7,
+            "3": 3,
+            "4": 1
+          },
+          "runs": 77,
+          "rleBits": 694,
+          "rleRatio": 2.7109375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03411865234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00970458984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00079345703125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 4,
+        "arm": "shuffledFrames",
+        "occupied": 46,
+        "longest": 6,
+        "movingLinks": 98,
+        "stationaryLinks": 14,
+        "candidateEvents": 1,
+        "candidateCopies": 2,
+        "ambiguousSources": 80,
+        "ambiguousTargets": 91,
+        "final": {
+          "components": 29,
+          "largest": 4,
+          "eligible": 9,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 3,
+            "3": 4,
+            "4": 2
+          },
+          "runs": 75,
+          "rleBits": 676,
+          "rleRatio": 2.640625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04193115234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00823974609375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00128173828125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 4,
+        "arm": "shuffledInitial",
+        "occupied": 46,
+        "longest": 8,
+        "movingLinks": 201,
+        "stationaryLinks": 0,
+        "candidateEvents": 2,
+        "candidateCopies": 5,
+        "ambiguousSources": 114,
+        "ambiguousTargets": 122,
+        "final": {
+          "components": 29,
+          "largest": 4,
+          "eligible": 14,
+          "uniqueMotifs": 5,
+          "sizeHistogram": {
+            "1": 15,
+            "2": 12,
+            "3": 1,
+            "4": 1
+          },
+          "runs": 77,
+          "rleBits": 694,
+          "rleRatio": 2.7109375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.02825927734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00628662109375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00018310546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 5,
+        "arm": "dynamic",
+        "occupied": 56,
+        "longest": 5,
+        "movingLinks": 175,
+        "stationaryLinks": 0,
+        "candidateEvents": 4,
+        "candidateCopies": 6,
+        "ambiguousSources": 205,
+        "ambiguousTargets": 202,
+        "final": {
+          "components": 35,
+          "largest": 6,
+          "eligible": 12,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 23,
+            "2": 8,
+            "3": 2,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 81,
+          "rleBits": 730,
+          "rleRatio": 2.8515625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0439453125
+            },
+            {
+              "scale": 4,
+              "variance": 0.0166015625
+            },
+            {
+              "scale": 8,
+              "variance": 0.0018310546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 5,
+        "arm": "shuffledFrames",
+        "occupied": 56,
+        "longest": 5,
+        "movingLinks": 103,
+        "stationaryLinks": 15,
+        "candidateEvents": 1,
+        "candidateCopies": 4,
+        "ambiguousSources": 69,
+        "ambiguousTargets": 76,
+        "final": {
+          "components": 40,
+          "largest": 4,
+          "eligible": 10,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 30,
+            "2": 6,
+            "3": 2,
+            "4": 2
+          },
+          "runs": 95,
+          "rleBits": 856,
+          "rleRatio": 3.34375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0341796875
+            },
+            {
+              "scale": 4,
+              "variance": 0.005859375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0020751953125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 5,
+        "arm": "shuffledInitial",
+        "occupied": 56,
+        "longest": 5,
+        "movingLinks": 152,
+        "stationaryLinks": 3,
+        "candidateEvents": 6,
+        "candidateCopies": 9,
+        "ambiguousSources": 215,
+        "ambiguousTargets": 210,
+        "final": {
+          "components": 36,
+          "largest": 4,
+          "eligible": 12,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 6,
+            "3": 4,
+            "4": 2
+          },
+          "runs": 97,
+          "rleBits": 874,
+          "rleRatio": 3.4140625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0322265625
+            },
+            {
+              "scale": 4,
+              "variance": 0.00927734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0010986328125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 6,
+        "arm": "dynamic",
+        "occupied": 59,
+        "longest": 5,
+        "movingLinks": 146,
+        "stationaryLinks": 1,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 213,
+        "ambiguousTargets": 220,
+        "final": {
+          "components": 36,
+          "largest": 4,
+          "eligible": 16,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 12,
+            "3": 1,
+            "4": 3
+          },
+          "runs": 92,
+          "rleBits": 829,
+          "rleRatio": 3.23828125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0396575927734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0096282958984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0012664794921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 6,
+        "arm": "shuffledFrames",
+        "occupied": 59,
+        "longest": 7,
+        "movingLinks": 102,
+        "stationaryLinks": 18,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 98,
+        "ambiguousTargets": 96,
+        "final": {
+          "components": 38,
+          "largest": 5,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 27,
+            "2": 4,
+            "3": 5,
+            "4": 1,
+            "5": 1
+          },
+          "runs": 95,
+          "rleBits": 856,
+          "rleRatio": 3.34375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0318450927734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0027923583984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0005340576171875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-5",
+        "seed": 6,
+        "arm": "shuffledInitial",
+        "occupied": 59,
+        "longest": 5,
+        "movingLinks": 165,
+        "stationaryLinks": 1,
+        "candidateEvents": 2,
+        "candidateCopies": 5,
+        "ambiguousSources": 129,
+        "ambiguousTargets": 141,
+        "final": {
+          "components": 33,
+          "largest": 5,
+          "eligible": 15,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 18,
+            "2": 8,
+            "3": 4,
+            "4": 2,
+            "5": 1
+          },
+          "runs": 93,
+          "rleBits": 838,
+          "rleRatio": 3.2734375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0357513427734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0115814208984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0032196044921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 1,
+        "arm": "dynamic",
+        "occupied": 67,
+        "longest": 6,
+        "movingLinks": 89,
+        "stationaryLinks": 23,
+        "candidateEvents": 3,
+        "candidateCopies": 3,
+        "ambiguousSources": 137,
+        "ambiguousTargets": 128,
+        "final": {
+          "components": 35,
+          "largest": 6,
+          "eligible": 13,
+          "uniqueMotifs": 12,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 3,
+            "3": 4,
+            "4": 4,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 97,
+          "rleBits": 874,
+          "rleRatio": 3.4140625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0574798583984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0201263427734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0040740966796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 1,
+        "arm": "shuffledFrames",
+        "occupied": 67,
+        "longest": 6,
+        "movingLinks": 110,
+        "stationaryLinks": 11,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 73,
+        "ambiguousTargets": 71,
+        "final": {
+          "components": 34,
+          "largest": 7,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 23,
+            "2": 3,
+            "3": 3,
+            "4": 2,
+            "7": 3
+          },
+          "runs": 104,
+          "rleBits": 937,
+          "rleRatio": 3.66015625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0496673583984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0123138427734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0019989013671875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 1,
+        "arm": "shuffledInitial",
+        "occupied": 67,
+        "longest": 9,
+        "movingLinks": 93,
+        "stationaryLinks": 26,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 107,
+        "ambiguousTargets": 104,
+        "final": {
+          "components": 39,
+          "largest": 5,
+          "eligible": 15,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 8,
+            "3": 3,
+            "4": 2,
+            "5": 2
+          },
+          "runs": 109,
+          "rleBits": 982,
+          "rleRatio": 3.8359375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0438079833984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0098724365234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0016326904296875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 2,
+        "arm": "dynamic",
+        "occupied": 62,
+        "longest": 8,
+        "movingLinks": 94,
+        "stationaryLinks": 35,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 147,
+        "ambiguousTargets": 146,
+        "final": {
+          "components": 29,
+          "largest": 7,
+          "eligible": 13,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 4,
+            "3": 5,
+            "5": 2,
+            "6": 1,
+            "7": 1
+          },
+          "runs": 87,
+          "rleBits": 784,
+          "rleRatio": 3.0625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04681396484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00921630859375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00103759765625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 2,
+        "arm": "shuffledFrames",
+        "occupied": 62,
+        "longest": 5,
+        "movingLinks": 90,
+        "stationaryLinks": 13,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 77,
+        "ambiguousTargets": 74,
+        "final": {
+          "components": 33,
+          "largest": 5,
+          "eligible": 15,
+          "uniqueMotifs": 11,
+          "sizeHistogram": {
+            "1": 18,
+            "2": 6,
+            "3": 6,
+            "4": 1,
+            "5": 2
+          },
+          "runs": 86,
+          "rleBits": 775,
+          "rleRatio": 3.02734375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04290771484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00531005859375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00213623046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 2,
+        "arm": "shuffledInitial",
+        "occupied": 62,
+        "longest": 8,
+        "movingLinks": 89,
+        "stationaryLinks": 24,
+        "candidateEvents": 2,
+        "candidateCopies": 2,
+        "ambiguousSources": 118,
+        "ambiguousTargets": 114,
+        "final": {
+          "components": 35,
+          "largest": 9,
+          "eligible": 13,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 9,
+            "3": 1,
+            "4": 1,
+            "6": 1,
+            "9": 1
+          },
+          "runs": 100,
+          "rleBits": 901,
+          "rleRatio": 3.51953125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03900146484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00726318359375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00079345703125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 3,
+        "arm": "dynamic",
+        "occupied": 53,
+        "longest": 10,
+        "movingLinks": 96,
+        "stationaryLinks": 30,
+        "candidateEvents": 1,
+        "candidateCopies": 5,
+        "ambiguousSources": 80,
+        "ambiguousTargets": 81,
+        "final": {
+          "components": 37,
+          "largest": 3,
+          "eligible": 11,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 26,
+            "2": 6,
+            "3": 5
+          },
+          "runs": 95,
+          "rleBits": 856,
+          "rleRatio": 3.34375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0381927490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0130462646484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0032196044921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 3,
+        "arm": "shuffledFrames",
+        "occupied": 53,
+        "longest": 6,
+        "movingLinks": 111,
+        "stationaryLinks": 9,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 79,
+        "ambiguousTargets": 74,
+        "final": {
+          "components": 29,
+          "largest": 10,
+          "eligible": 7,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 1,
+            "3": 3,
+            "4": 1,
+            "6": 1,
+            "10": 1
+          },
+          "runs": 79,
+          "rleBits": 712,
+          "rleRatio": 2.78125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0303802490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0115814208984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0016326904296875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 3,
+        "arm": "shuffledInitial",
+        "occupied": 53,
+        "longest": 7,
+        "movingLinks": 115,
+        "stationaryLinks": 38,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 112,
+        "ambiguousTargets": 114,
+        "final": {
+          "components": 36,
+          "largest": 4,
+          "eligible": 11,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 25,
+            "2": 7,
+            "3": 2,
+            "4": 2
+          },
+          "runs": 91,
+          "rleBits": 820,
+          "rleRatio": 3.203125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0303802490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0052337646484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0006561279296875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 4,
+        "arm": "dynamic",
+        "occupied": 46,
+        "longest": 8,
+        "movingLinks": 121,
+        "stationaryLinks": 44,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 89,
+        "ambiguousTargets": 96,
+        "final": {
+          "components": 27,
+          "largest": 4,
+          "eligible": 11,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 6,
+            "3": 2,
+            "4": 3
+          },
+          "runs": 73,
+          "rleBits": 658,
+          "rleRatio": 2.5703125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03997802734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00579833984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00201416015625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 4,
+        "arm": "shuffledFrames",
+        "occupied": 46,
+        "longest": 5,
+        "movingLinks": 119,
+        "stationaryLinks": 13,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 109,
+        "ambiguousTargets": 98,
+        "final": {
+          "components": 30,
+          "largest": 6,
+          "eligible": 9,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 5,
+            "3": 3,
+            "6": 1
+          },
+          "runs": 79,
+          "rleBits": 712,
+          "rleRatio": 2.78125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03802490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01068115234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00115966796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 4,
+        "arm": "shuffledInitial",
+        "occupied": 46,
+        "longest": 8,
+        "movingLinks": 96,
+        "stationaryLinks": 32,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 128,
+        "ambiguousTargets": 122,
+        "final": {
+          "components": 27,
+          "largest": 6,
+          "eligible": 9,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 18,
+            "2": 5,
+            "3": 2,
+            "6": 2
+          },
+          "runs": 74,
+          "rleBits": 667,
+          "rleRatio": 2.60546875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03997802734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01556396484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00213623046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 5,
+        "arm": "dynamic",
+        "occupied": 56,
+        "longest": 12,
+        "movingLinks": 92,
+        "stationaryLinks": 26,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 117,
+        "ambiguousTargets": 121,
+        "final": {
+          "components": 31,
+          "largest": 6,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 5,
+            "3": 2,
+            "4": 1,
+            "5": 2,
+            "6": 1
+          },
+          "runs": 88,
+          "rleBits": 793,
+          "rleRatio": 3.09765625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0439453125
+            },
+            {
+              "scale": 4,
+              "variance": 0.00732421875
+            },
+            {
+              "scale": 8,
+              "variance": 0.0015869140625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 5,
+        "arm": "shuffledFrames",
+        "occupied": 56,
+        "longest": 5,
+        "movingLinks": 101,
+        "stationaryLinks": 12,
+        "candidateEvents": 1,
+        "candidateCopies": 4,
+        "ambiguousSources": 72,
+        "ambiguousTargets": 77,
+        "final": {
+          "components": 28,
+          "largest": 7,
+          "eligible": 12,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 16,
+            "2": 7,
+            "4": 2,
+            "5": 1,
+            "6": 1,
+            "7": 1
+          },
+          "runs": 82,
+          "rleBits": 739,
+          "rleRatio": 2.88671875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0458984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00830078125
+            },
+            {
+              "scale": 8,
+              "variance": 0.0010986328125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 5,
+        "arm": "shuffledInitial",
+        "occupied": 56,
+        "longest": 10,
+        "movingLinks": 114,
+        "stationaryLinks": 47,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 107,
+        "ambiguousTargets": 100,
+        "final": {
+          "components": 37,
+          "largest": 7,
+          "eligible": 8,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 29,
+            "2": 2,
+            "3": 4,
+            "4": 1,
+            "7": 1
+          },
+          "runs": 96,
+          "rleBits": 865,
+          "rleRatio": 3.37890625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0322265625
+            },
+            {
+              "scale": 4,
+              "variance": 0.01123046875
+            },
+            {
+              "scale": 8,
+              "variance": 0.0018310546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 6,
+        "arm": "dynamic",
+        "occupied": 59,
+        "longest": 10,
+        "movingLinks": 114,
+        "stationaryLinks": 49,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 109,
+        "ambiguousTargets": 109,
+        "final": {
+          "components": 36,
+          "largest": 4,
+          "eligible": 14,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 8,
+            "3": 3,
+            "4": 3
+          },
+          "runs": 93,
+          "rleBits": 838,
+          "rleRatio": 3.2734375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0455169677734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0110931396484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0044403076171875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 6,
+        "arm": "shuffledFrames",
+        "occupied": 59,
+        "longest": 5,
+        "movingLinks": 103,
+        "stationaryLinks": 12,
+        "candidateEvents": 1,
+        "candidateCopies": 6,
+        "ambiguousSources": 81,
+        "ambiguousTargets": 87,
+        "final": {
+          "components": 33,
+          "largest": 6,
+          "eligible": 14,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 19,
+            "2": 8,
+            "3": 3,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 98,
+          "rleBits": 883,
+          "rleRatio": 3.44921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0513763427734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0101165771484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0023651123046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-6",
+        "seed": 6,
+        "arm": "shuffledInitial",
+        "occupied": 59,
+        "longest": 7,
+        "movingLinks": 98,
+        "stationaryLinks": 22,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 105,
+        "ambiguousTargets": 115,
+        "final": {
+          "components": 31,
+          "largest": 6,
+          "eligible": 16,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 15,
+            "2": 9,
+            "3": 5,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 85,
+          "rleBits": 766,
+          "rleRatio": 2.9921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0572357177734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0184173583984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0096893310546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 1,
+        "arm": "dynamic",
+        "occupied": 67,
+        "longest": 5,
+        "movingLinks": 97,
+        "stationaryLinks": 16,
+        "candidateEvents": 2,
+        "candidateCopies": 2,
+        "ambiguousSources": 92,
+        "ambiguousTargets": 95,
+        "final": {
+          "components": 31,
+          "largest": 8,
+          "eligible": 14,
+          "uniqueMotifs": 11,
+          "sizeHistogram": {
+            "1": 17,
+            "2": 4,
+            "3": 4,
+            "4": 3,
+            "5": 2,
+            "8": 1
+          },
+          "runs": 98,
+          "rleBits": 883,
+          "rleRatio": 3.44921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0535736083984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0093841552734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0016326904296875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 1,
+        "arm": "shuffledFrames",
+        "occupied": 67,
+        "longest": 5,
+        "movingLinks": 90,
+        "stationaryLinks": 10,
+        "candidateEvents": 2,
+        "candidateCopies": 5,
+        "ambiguousSources": 78,
+        "ambiguousTargets": 72,
+        "final": {
+          "components": 42,
+          "largest": 5,
+          "eligible": 15,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 27,
+            "2": 9,
+            "3": 4,
+            "5": 2
+          },
+          "runs": 112,
+          "rleBits": 1009,
+          "rleRatio": 3.94140625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0340423583984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0093841552734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0004119873046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 1,
+        "arm": "shuffledInitial",
+        "occupied": 67,
+        "longest": 6,
+        "movingLinks": 97,
+        "stationaryLinks": 25,
+        "candidateEvents": 1,
+        "candidateCopies": 3,
+        "ambiguousSources": 89,
+        "ambiguousTargets": 87,
+        "final": {
+          "components": 30,
+          "largest": 18,
+          "eligible": 11,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 18,
+            "2": 8,
+            "3": 1,
+            "5": 1,
+            "7": 1,
+            "18": 1
+          },
+          "runs": 91,
+          "rleBits": 820,
+          "rleRatio": 3.203125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0457611083984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0098724365234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0001678466796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 2,
+        "arm": "dynamic",
+        "occupied": 62,
+        "longest": 6,
+        "movingLinks": 120,
+        "stationaryLinks": 36,
+        "candidateEvents": 1,
+        "candidateCopies": 3,
+        "ambiguousSources": 131,
+        "ambiguousTargets": 138,
+        "final": {
+          "components": 34,
+          "largest": 7,
+          "eligible": 14,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 7,
+            "3": 4,
+            "4": 1,
+            "5": 1,
+            "7": 1
+          },
+          "runs": 109,
+          "rleBits": 982,
+          "rleRatio": 3.8359375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04681396484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01409912109375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00213623046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 2,
+        "arm": "shuffledFrames",
+        "occupied": 62,
+        "longest": 4,
+        "movingLinks": 100,
+        "stationaryLinks": 13,
+        "candidateEvents": 3,
+        "candidateCopies": 4,
+        "ambiguousSources": 87,
+        "ambiguousTargets": 84,
+        "final": {
+          "components": 29,
+          "largest": 6,
+          "eligible": 11,
+          "uniqueMotifs": 12,
+          "sizeHistogram": {
+            "1": 18,
+            "2": 2,
+            "3": 3,
+            "4": 1,
+            "5": 3,
+            "6": 2
+          },
+          "runs": 83,
+          "rleBits": 748,
+          "rleRatio": 2.921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.05853271484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01605224609375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00103759765625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 2,
+        "arm": "shuffledInitial",
+        "occupied": 62,
+        "longest": 5,
+        "movingLinks": 89,
+        "stationaryLinks": 19,
+        "candidateEvents": 2,
+        "candidateCopies": 8,
+        "ambiguousSources": 147,
+        "ambiguousTargets": 159,
+        "final": {
+          "components": 35,
+          "largest": 11,
+          "eligible": 13,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 8,
+            "3": 3,
+            "4": 1,
+            "11": 1
+          },
+          "runs": 95,
+          "rleBits": 856,
+          "rleRatio": 3.34375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04486083984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00970458984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00299072265625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 3,
+        "arm": "dynamic",
+        "occupied": 53,
+        "longest": 12,
+        "movingLinks": 118,
+        "stationaryLinks": 34,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 108,
+        "ambiguousTargets": 113,
+        "final": {
+          "components": 31,
+          "largest": 5,
+          "eligible": 12,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 19,
+            "2": 6,
+            "3": 3,
+            "4": 2,
+            "5": 1
+          },
+          "runs": 87,
+          "rleBits": 784,
+          "rleRatio": 3.0625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0538177490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0149993896484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0007781982421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 3,
+        "arm": "shuffledFrames",
+        "occupied": 53,
+        "longest": 5,
+        "movingLinks": 112,
+        "stationaryLinks": 21,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 77,
+        "ambiguousTargets": 90,
+        "final": {
+          "components": 34,
+          "largest": 6,
+          "eligible": 9,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 25,
+            "2": 5,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 91,
+          "rleBits": 820,
+          "rleRatio": 3.203125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0381927490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0096282958984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0019989013671875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 3,
+        "arm": "shuffledInitial",
+        "occupied": 53,
+        "longest": 6,
+        "movingLinks": 88,
+        "stationaryLinks": 33,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 179,
+        "ambiguousTargets": 175,
+        "final": {
+          "components": 33,
+          "largest": 6,
+          "eligible": 9,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 3,
+            "3": 4,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 84,
+          "rleBits": 757,
+          "rleRatio": 2.95703125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0401458740234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0110931396484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0051727294921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 4,
+        "arm": "dynamic",
+        "occupied": 46,
+        "longest": 9,
+        "movingLinks": 117,
+        "stationaryLinks": 46,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 120,
+        "ambiguousTargets": 134,
+        "final": {
+          "components": 31,
+          "largest": 4,
+          "eligible": 11,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 8,
+            "3": 2,
+            "4": 1
+          },
+          "runs": 86,
+          "rleBits": 775,
+          "rleRatio": 3.02734375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.02825927734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00775146484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00250244140625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 4,
+        "arm": "shuffledFrames",
+        "occupied": 46,
+        "longest": 5,
+        "movingLinks": 103,
+        "stationaryLinks": 18,
+        "candidateEvents": 3,
+        "candidateCopies": 7,
+        "ambiguousSources": 82,
+        "ambiguousTargets": 97,
+        "final": {
+          "components": 28,
+          "largest": 6,
+          "eligible": 10,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 18,
+            "2": 7,
+            "3": 1,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 75,
+          "rleBits": 676,
+          "rleRatio": 2.640625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03411865234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00872802734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00360107421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 4,
+        "arm": "shuffledInitial",
+        "occupied": 46,
+        "longest": 9,
+        "movingLinks": 107,
+        "stationaryLinks": 38,
+        "candidateEvents": 2,
+        "candidateCopies": 6,
+        "ambiguousSources": 159,
+        "ambiguousTargets": 153,
+        "final": {
+          "components": 30,
+          "largest": 6,
+          "eligible": 8,
+          "uniqueMotifs": 5,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 5,
+            "3": 1,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 83,
+          "rleBits": 748,
+          "rleRatio": 2.921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.03997802734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01068115234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00250244140625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 5,
+        "arm": "dynamic",
+        "occupied": 56,
+        "longest": 9,
+        "movingLinks": 117,
+        "stationaryLinks": 26,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 124,
+        "ambiguousTargets": 131,
+        "final": {
+          "components": 31,
+          "largest": 7,
+          "eligible": 8,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 23,
+            "2": 3,
+            "3": 1,
+            "4": 1,
+            "6": 1,
+            "7": 2
+          },
+          "runs": 87,
+          "rleBits": 784,
+          "rleRatio": 3.0625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0458984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01220703125
+            },
+            {
+              "scale": 8,
+              "variance": 0.0030517578125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 5,
+        "arm": "shuffledFrames",
+        "occupied": 56,
+        "longest": 7,
+        "movingLinks": 112,
+        "stationaryLinks": 19,
+        "candidateEvents": 1,
+        "candidateCopies": 2,
+        "ambiguousSources": 82,
+        "ambiguousTargets": 79,
+        "final": {
+          "components": 31,
+          "largest": 7,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 5,
+            "3": 3,
+            "4": 1,
+            "6": 1,
+            "7": 1
+          },
+          "runs": 78,
+          "rleBits": 703,
+          "rleRatio": 2.74609375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0458984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01318359375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0015869140625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 5,
+        "arm": "shuffledInitial",
+        "occupied": 56,
+        "longest": 8,
+        "movingLinks": 105,
+        "stationaryLinks": 29,
+        "candidateEvents": 2,
+        "candidateCopies": 3,
+        "ambiguousSources": 103,
+        "ambiguousTargets": 114,
+        "final": {
+          "components": 34,
+          "largest": 7,
+          "eligible": 9,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 25,
+            "2": 3,
+            "3": 3,
+            "4": 1,
+            "5": 1,
+            "7": 1
+          },
+          "runs": 89,
+          "rleBits": 802,
+          "rleRatio": 3.1328125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0400390625
+            },
+            {
+              "scale": 4,
+              "variance": 0.00537109375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0015869140625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 6,
+        "arm": "dynamic",
+        "occupied": 59,
+        "longest": 6,
+        "movingLinks": 121,
+        "stationaryLinks": 27,
+        "candidateEvents": 1,
+        "candidateCopies": 3,
+        "ambiguousSources": 147,
+        "ambiguousTargets": 136,
+        "final": {
+          "components": 32,
+          "largest": 7,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 4,
+            "3": 2,
+            "4": 3,
+            "5": 1,
+            "7": 1
+          },
+          "runs": 89,
+          "rleBits": 802,
+          "rleRatio": 3.1328125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0416107177734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0081634521484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0009002685546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 6,
+        "arm": "shuffledFrames",
+        "occupied": 59,
+        "longest": 5,
+        "movingLinks": 89,
+        "stationaryLinks": 17,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 75,
+        "ambiguousTargets": 69,
+        "final": {
+          "components": 37,
+          "largest": 6,
+          "eligible": 10,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 27,
+            "2": 6,
+            "3": 1,
+            "5": 1,
+            "6": 2
+          },
+          "runs": 97,
+          "rleBits": 874,
+          "rleRatio": 3.4140625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0416107177734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0071868896484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0027313232421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-7",
+        "seed": 6,
+        "arm": "shuffledInitial",
+        "occupied": 59,
+        "longest": 11,
+        "movingLinks": 127,
+        "stationaryLinks": 40,
+        "candidateEvents": 2,
+        "candidateCopies": 5,
+        "ambiguousSources": 96,
+        "ambiguousTargets": 96,
+        "final": {
+          "components": 34,
+          "largest": 5,
+          "eligible": 13,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 6,
+            "3": 4,
+            "4": 1,
+            "5": 2
+          },
+          "runs": 93,
+          "rleBits": 838,
+          "rleRatio": 3.2734375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0357513427734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0115814208984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0019989013671875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 1,
+        "arm": "dynamic",
+        "occupied": 67,
+        "longest": 4,
+        "movingLinks": 92,
+        "stationaryLinks": 1,
+        "candidateEvents": 3,
+        "candidateCopies": 4,
+        "ambiguousSources": 116,
+        "ambiguousTargets": 120,
+        "final": {
+          "components": 35,
+          "largest": 8,
+          "eligible": 11,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 4,
+            "3": 3,
+            "5": 2,
+            "8": 2
+          },
+          "runs": 97,
+          "rleBits": 874,
+          "rleRatio": 3.4140625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0438079833984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0176849365234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0026092529296875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 1,
+        "arm": "shuffledFrames",
+        "occupied": 67,
+        "longest": 5,
+        "movingLinks": 92,
+        "stationaryLinks": 14,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 63,
+        "ambiguousTargets": 72,
+        "final": {
+          "components": 36,
+          "largest": 5,
+          "eligible": 16,
+          "uniqueMotifs": 11,
+          "sizeHistogram": {
+            "1": 20,
+            "2": 8,
+            "3": 3,
+            "4": 3,
+            "5": 2
+          },
+          "runs": 107,
+          "rleBits": 964,
+          "rleRatio": 3.765625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0418548583984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0059661865234375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0023651123046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 1,
+        "arm": "shuffledInitial",
+        "occupied": 67,
+        "longest": 5,
+        "movingLinks": 164,
+        "stationaryLinks": 0,
+        "candidateEvents": 3,
+        "candidateCopies": 3,
+        "ambiguousSources": 97,
+        "ambiguousTargets": 94,
+        "final": {
+          "components": 36,
+          "largest": 11,
+          "eligible": 12,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 5,
+            "3": 3,
+            "4": 2,
+            "5": 1,
+            "11": 1
+          },
+          "runs": 94,
+          "rleBits": 847,
+          "rleRatio": 3.30859375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0359954833984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0103607177734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0021209716796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 2,
+        "arm": "dynamic",
+        "occupied": 62,
+        "longest": 5,
+        "movingLinks": 127,
+        "stationaryLinks": 2,
+        "candidateEvents": 3,
+        "candidateCopies": 5,
+        "ambiguousSources": 133,
+        "ambiguousTargets": 143,
+        "final": {
+          "components": 34,
+          "largest": 6,
+          "eligible": 13,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 5,
+            "3": 4,
+            "4": 2,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 90,
+          "rleBits": 811,
+          "rleRatio": 3.16796875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04681396484375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00970458984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00164794921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 2,
+        "arm": "shuffledFrames",
+        "occupied": 62,
+        "longest": 6,
+        "movingLinks": 123,
+        "stationaryLinks": 11,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 84,
+        "ambiguousTargets": 80,
+        "final": {
+          "components": 29,
+          "largest": 7,
+          "eligible": 11,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 18,
+            "2": 3,
+            "3": 3,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 2
+          },
+          "runs": 93,
+          "rleBits": 838,
+          "rleRatio": 3.2734375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04095458984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01116943359375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00347900390625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 2,
+        "arm": "shuffledInitial",
+        "occupied": 62,
+        "longest": 6,
+        "movingLinks": 106,
+        "stationaryLinks": 0,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 143,
+        "ambiguousTargets": 152,
+        "final": {
+          "components": 33,
+          "largest": 7,
+          "eligible": 12,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 5,
+            "3": 4,
+            "6": 2,
+            "7": 1
+          },
+          "runs": 96,
+          "rleBits": 865,
+          "rleRatio": 3.37890625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04095458984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01361083984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00213623046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 3,
+        "arm": "dynamic",
+        "occupied": 53,
+        "longest": 5,
+        "movingLinks": 111,
+        "stationaryLinks": 2,
+        "candidateEvents": 2,
+        "candidateCopies": 5,
+        "ambiguousSources": 146,
+        "ambiguousTargets": 150,
+        "final": {
+          "components": 34,
+          "largest": 5,
+          "eligible": 10,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 24,
+            "2": 5,
+            "3": 3,
+            "5": 2
+          },
+          "runs": 82,
+          "rleBits": 739,
+          "rleRatio": 2.88671875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0362396240234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0106048583984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0009002685546875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 3,
+        "arm": "shuffledFrames",
+        "occupied": 53,
+        "longest": 5,
+        "movingLinks": 117,
+        "stationaryLinks": 26,
+        "candidateEvents": 1,
+        "candidateCopies": 2,
+        "ambiguousSources": 89,
+        "ambiguousTargets": 94,
+        "final": {
+          "components": 23,
+          "largest": 6,
+          "eligible": 14,
+          "uniqueMotifs": 11,
+          "sizeHistogram": {
+            "1": 9,
+            "2": 6,
+            "3": 3,
+            "4": 3,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 78,
+          "rleBits": 703,
+          "rleRatio": 2.74609375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0616302490234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0169525146484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0074920654296875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 3,
+        "arm": "shuffledInitial",
+        "occupied": 53,
+        "longest": 7,
+        "movingLinks": 129,
+        "stationaryLinks": 0,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 118,
+        "ambiguousTargets": 125,
+        "final": {
+          "components": 30,
+          "largest": 6,
+          "eligible": 12,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 18,
+            "2": 6,
+            "3": 3,
+            "4": 2,
+            "6": 1
+          },
+          "runs": 86,
+          "rleBits": 775,
+          "rleRatio": 3.02734375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0362396240234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0101165771484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0013885498046875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 4,
+        "arm": "dynamic",
+        "occupied": 46,
+        "longest": 7,
+        "movingLinks": 125,
+        "stationaryLinks": 0,
+        "candidateEvents": 1,
+        "candidateCopies": 2,
+        "ambiguousSources": 120,
+        "ambiguousTargets": 127,
+        "final": {
+          "components": 28,
+          "largest": 9,
+          "eligible": 7,
+          "uniqueMotifs": 5,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 4,
+            "3": 1,
+            "5": 1,
+            "9": 1
+          },
+          "runs": 81,
+          "rleBits": 730,
+          "rleRatio": 2.8515625,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04388427734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01409912109375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00396728515625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 4,
+        "arm": "shuffledFrames",
+        "occupied": 46,
+        "longest": 9,
+        "movingLinks": 120,
+        "stationaryLinks": 10,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 69,
+        "ambiguousTargets": 79,
+        "final": {
+          "components": 28,
+          "largest": 6,
+          "eligible": 10,
+          "uniqueMotifs": 7,
+          "sizeHistogram": {
+            "1": 18,
+            "2": 5,
+            "3": 4,
+            "6": 1
+          },
+          "runs": 68,
+          "rleBits": 613,
+          "rleRatio": 2.39453125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.04193115234375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01312255859375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00128173828125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 4,
+        "arm": "shuffledInitial",
+        "occupied": 46,
+        "longest": 7,
+        "movingLinks": 149,
+        "stationaryLinks": 0,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 134,
+        "ambiguousTargets": 139,
+        "final": {
+          "components": 34,
+          "largest": 4,
+          "eligible": 7,
+          "uniqueMotifs": 6,
+          "sizeHistogram": {
+            "1": 27,
+            "2": 4,
+            "3": 1,
+            "4": 2
+          },
+          "runs": 83,
+          "rleBits": 748,
+          "rleRatio": 2.921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.02825927734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.00482177734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.00115966796875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 5,
+        "arm": "dynamic",
+        "occupied": 56,
+        "longest": 6,
+        "movingLinks": 124,
+        "stationaryLinks": 0,
+        "candidateEvents": 2,
+        "candidateCopies": 2,
+        "ambiguousSources": 138,
+        "ambiguousTargets": 133,
+        "final": {
+          "components": 37,
+          "largest": 4,
+          "eligible": 12,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 25,
+            "2": 6,
+            "3": 5,
+            "4": 1
+          },
+          "runs": 91,
+          "rleBits": 820,
+          "rleRatio": 3.203125,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0458984375
+            },
+            {
+              "scale": 4,
+              "variance": 0.01025390625
+            },
+            {
+              "scale": 8,
+              "variance": 0.0028076171875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 5,
+        "arm": "shuffledFrames",
+        "occupied": 56,
+        "longest": 5,
+        "movingLinks": 95,
+        "stationaryLinks": 22,
+        "candidateEvents": 2,
+        "candidateCopies": 4,
+        "ambiguousSources": 83,
+        "ambiguousTargets": 99,
+        "final": {
+          "components": 28,
+          "largest": 8,
+          "eligible": 11,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 17,
+            "2": 3,
+            "3": 5,
+            "4": 1,
+            "6": 1,
+            "8": 1
+          },
+          "runs": 82,
+          "rleBits": 739,
+          "rleRatio": 2.88671875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0419921875
+            },
+            {
+              "scale": 4,
+              "variance": 0.00927734375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0025634765625
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 5,
+        "arm": "shuffledInitial",
+        "occupied": 56,
+        "longest": 8,
+        "movingLinks": 134,
+        "stationaryLinks": 2,
+        "candidateEvents": 2,
+        "candidateCopies": 3,
+        "ambiguousSources": 145,
+        "ambiguousTargets": 130,
+        "final": {
+          "components": 31,
+          "largest": 7,
+          "eligible": 9,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 22,
+            "2": 3,
+            "3": 1,
+            "4": 2,
+            "5": 2,
+            "7": 1
+          },
+          "runs": 95,
+          "rleBits": 856,
+          "rleRatio": 3.34375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0380859375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0107421875
+            },
+            {
+              "scale": 8,
+              "variance": 0.0001220703125
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 6,
+        "arm": "dynamic",
+        "occupied": 59,
+        "longest": 6,
+        "movingLinks": 124,
+        "stationaryLinks": 0,
+        "candidateEvents": 2,
+        "candidateCopies": 6,
+        "ambiguousSources": 122,
+        "ambiguousTargets": 125,
+        "final": {
+          "components": 33,
+          "largest": 7,
+          "eligible": 12,
+          "uniqueMotifs": 8,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 6,
+            "3": 2,
+            "4": 2,
+            "5": 1,
+            "7": 1
+          },
+          "runs": 90,
+          "rleBits": 811,
+          "rleRatio": 3.16796875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0455169677734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0096282958984375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0002899169921875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 6,
+        "arm": "shuffledFrames",
+        "occupied": 59,
+        "longest": 5,
+        "movingLinks": 96,
+        "stationaryLinks": 19,
+        "candidateEvents": 1,
+        "candidateCopies": 1,
+        "ambiguousSources": 69,
+        "ambiguousTargets": 72,
+        "final": {
+          "components": 33,
+          "largest": 7,
+          "eligible": 12,
+          "uniqueMotifs": 9,
+          "sizeHistogram": {
+            "1": 21,
+            "2": 6,
+            "3": 3,
+            "5": 2,
+            "7": 1
+          },
+          "runs": 86,
+          "rleBits": 775,
+          "rleRatio": 3.02734375,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0474700927734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0101165771484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0027313232421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      },
+      {
+        "law": "seed-8",
+        "seed": 6,
+        "arm": "shuffledInitial",
+        "occupied": 59,
+        "longest": 5,
+        "movingLinks": 100,
+        "stationaryLinks": 0,
+        "candidateEvents": 0,
+        "candidateCopies": 0,
+        "ambiguousSources": 125,
+        "ambiguousTargets": 121,
+        "final": {
+          "components": 32,
+          "largest": 6,
+          "eligible": 13,
+          "uniqueMotifs": 10,
+          "sizeHistogram": {
+            "1": 19,
+            "2": 6,
+            "3": 3,
+            "4": 2,
+            "5": 1,
+            "6": 1
+          },
+          "runs": 98,
+          "rleBits": 883,
+          "rleRatio": 3.44921875,
+          "levels": [
+            {
+              "scale": 2,
+              "variance": 0.0494232177734375
+            },
+            {
+              "scale": 4,
+              "variance": 0.0091400146484375
+            },
+            {
+              "scale": 8,
+              "variance": 0.0017547607421875
+            },
+            {
+              "scale": 16,
+              "variance": 0
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
