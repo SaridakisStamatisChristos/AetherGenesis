@@ -12,4 +12,10 @@ The model is an even square toroidal binary lattice with alternating 2x2 Margolu
 
 ## Status
 
-Campaign A foundation implemented and tested in a JavaScript execution environment; CI qualification pending until recorded. Later campaigns are planned, not implemented. See docs/ROADMAP.md and evidence/foundation.json.
+Campaign A qualified in GitHub Actions run 49423887319. Campaign B implements exhaustive law census, two boundary conditions, single-particle transport, correlation and null tests; V8 qualification passed and Node CI is pending. Campaigns C–F remain planned. See docs/ROADMAP.md and evidence/foundation.json.
+
+## Physics experiments
+
+    npm run physics
+
+Outputs exact census and exploratory transport/correlation records. Closed boundaries leave unmatched edge cells unchanged; periodic boundaries wrap. Neither is a calibrated model of real physics. See docs/PHYSICS.md.

@@ -4,16 +4,16 @@ Every gate requires tests, documented assumptions and reproducible evidence. No 
 
 | Gate | Objective | State |
 |---|---|---|
-| A1 | Preserve source and define bounded binary model | locally verified |
-| A2 | Seeded initialization and deterministic rule generation | locally verified |
-| A3 | Alternating partition dynamics with inverse | locally verified |
-| A4 | Structural observables and paired inheritance pilot | locally verified |
-| A5 | CLI, evidence and cross-platform CI | implementation; CI pending |
-| B1 | Enumerate admissible local rules | planned |
-| B2 | Characterize conservation and reversibility | planned |
-| B3 | Explore transport and correlation functions | planned |
-| B4 | Compare interaction laws and boundary conditions | planned |
-| B5 | Physics-model qualification and null tests | planned |
+| A1 | Preserve source and define bounded binary model | CI verified (Campaign A) |
+| A2 | Seeded initialization and deterministic rule generation | CI verified (Campaign A) |
+| A3 | Alternating partition dynamics with inverse | CI verified (Campaign A) |
+| A4 | Structural observables and paired inheritance pilot | CI verified (Campaign A) |
+| A5 | CLI, evidence and cross-platform CI | CI verified (Campaign A) |
+| B1 | Enumerate admissible local rules | V8 verified; CI pending |
+| B2 | Characterize conservation and reversibility | V8 verified; CI pending |
+| B3 | Explore transport and correlation functions | V8 verified; CI pending |
+| B4 | Compare interaction laws and boundary conditions | V8 verified; CI pending |
+| B5 | Physics-model qualification and null tests | V8 verified; CI pending |
 | C1 | Connected component and motif analysis | planned |
 | C2 | Temporal persistence and moving structures | planned |
 | C3 | Compression and multiscale observables | planned |
