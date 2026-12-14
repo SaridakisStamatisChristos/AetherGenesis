@@ -1,0 +1,44 @@
+# Master research roadmap v1.0
+
+Every gate requires tests, documented assumptions and reproducible evidence. No positive emergence outcome is mandatory.
+
+| Gate | Objective | State |
+|---|---|---|
+| A1 | Preserve source and define bounded binary model | locally verified |
+| A2 | Seeded initialization and deterministic rule generation | locally verified |
+| A3 | Alternating partition dynamics with inverse | locally verified |
+| A4 | Structural observables and paired inheritance pilot | locally verified |
+| A5 | CLI, evidence and cross-platform CI | implementation; CI pending |
+| B1 | Enumerate admissible local rules | planned |
+| B2 | Characterize conservation and reversibility | planned |
+| B3 | Explore transport and correlation functions | planned |
+| B4 | Compare interaction laws and boundary conditions | planned |
+| B5 | Physics-model qualification and null tests | planned |
+| C1 | Connected component and motif analysis | planned |
+| C2 | Temporal persistence and moving structures | planned |
+| C3 | Compression and multiscale observables | planned |
+| C4 | Replication detection with shuffled controls | planned |
+| C5 | Self-organization qualification | planned |
+| D1 | Versioned durable universe checkpoints | planned |
+| D2 | Information-budget constrained inheritance | planned |
+| D3 | Exactly density-matched and randomized controls | planned |
+| D4 | Multi-seed lineage experiments | planned |
+| D5 | Inheritance effects and uncertainty analysis | planned |
+| E1 | Law genome and mutation operators | planned |
+| E2 | Neutral drift and selection baselines | planned |
+| E3 | Population-level universe reproduction | planned |
+| E4 | Fitness leakage and metric gaming audits | planned |
+| E5 | Meta-evolution qualification | planned |
+| F1 | Information transfer and causal perturbation | planned |
+| F2 | Memory and prediction operational tests | planned |
+| F3 | Held-out environments and generalization | planned |
+| F4 | Independent replication and negative results | planned |
+| F5 | Release qualification, documentation and reproducibility | planned |
+
+## Research guardrails
+- A finite lattice does not model creation from literal nothing. Initial bits and local transition laws are explicit assumptions.
+- Shannon entropy alone is not evidence of complexity, cognition or intelligence; random states can maximize it.
+- Distinguish algorithmic inheritance from empirical benefit of inheritance. No causal claim from one seed.
+- Distinguish conserved occupied-cell count from physical energy or mass.
+- Never select experiments after seeing results without recording the exploratory nature.
+- Keep original archive immutable and separate from the scientific implementation.

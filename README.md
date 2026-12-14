@@ -1,0 +1,15 @@
+# AetherGenesis
+
+A reproducible laboratory for recursive binary universes and cross-universe information inheritance. The original HTML is preserved in archive/ (Git blob 0d28ca9aa408960ed6ad702d6f841153d3ae49f6; SHA-256 cac6b04986b00eff28b5236185b6cdda0eb9f600abba97dd5df9401cb676b508).
+
+## Run (Node.js 22+, no dependencies)
+
+    npm test
+    node src/cli.mjs > experiment.json
+    node src/cli.mjs '{"size":32,"steps":100,"cycles":10,"seed":42}' > experiment.json
+
+The model is an even square toroidal binary lattice with alternating 2x2 Margolus partitions and a seeded population-preserving bijection on 16 block states. Each step is reversible when phase is known. The laws are specified by the researcher; this is not physical quantum mechanics, spontaneous law discovery, life or consciousness. Across cycles, the spatial arm inherits a fraction of terminal bits, the shuffled arm inherits from a permuted terminal grid, and the reset arm receives fresh randomness. All use the same per-cycle exogenous seed. Partial masks do not exactly preserve density across arms; record density and use stronger matched controls in D. No monotone complexity objective is built in.
+
+## Status
+
+Campaign A foundation implemented and tested in a JavaScript execution environment; CI qualification pending until recorded. Later campaigns are planned, not implemented. See docs/ROADMAP.md and evidence/foundation.json.

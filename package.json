@@ -1,0 +1,13 @@
+{
+  "name": "aethergenesis",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node test/qualification.mjs",
+    "experiment": "node src/cli.mjs"
+  }
+}
