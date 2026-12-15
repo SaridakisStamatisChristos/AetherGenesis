@@ -14,16 +14,16 @@ Every gate requires tests, documented assumptions and reproducible evidence. No 
 | B3 | Explore transport and correlation functions | CI verified (Campaign B) |
 | B4 | Compare interaction laws and boundary conditions | CI verified (Campaign B) |
 | B5 | Physics-model qualification and null tests | CI verified (Campaign B) |
-| C1 | Connected component and motif analysis | V8 verified; CI pending |
-| C2 | Temporal persistence and moving structures | V8 verified; CI pending |
-| C3 | Compression and multiscale observables | V8 verified; CI pending |
-| C4 | Replication detection with shuffled controls | V8 verified; CI pending |
-| C5 | Self-organization qualification | V8 verified; CI pending |
-| D1 | Versioned durable universe checkpoints | planned |
-| D2 | Information-budget constrained inheritance | planned |
-| D3 | Exactly density-matched and randomized controls | planned |
-| D4 | Multi-seed lineage experiments | planned |
-| D5 | Inheritance effects and uncertainty analysis | planned |
+| C1 | Connected component and motif analysis | CI verified (Campaign C) |
+| C2 | Temporal persistence and moving structures | CI verified (Campaign C) |
+| C3 | Compression and multiscale observables | CI verified (Campaign C) |
+| C4 | Replication detection with shuffled controls | CI verified (Campaign C) |
+| C5 | Self-organization qualification | CI verified (Campaign C) |
+| D1 | Versioned durable universe checkpoints | implemented; V8 algorithm checks passed; Node CI pending |
+| D2 | Information-budget constrained inheritance | implemented; V8 algorithm checks passed; Node CI pending |
+| D3 | Exactly density-matched and randomized controls | implemented; V8 algorithm checks passed; Node CI pending |
+| D4 | Multi-seed lineage experiments | implemented; V8 algorithm checks passed; Node CI pending |
+| D5 | Inheritance effects and uncertainty analysis | implemented; V8 algorithm checks passed; Node CI pending |
 | E1 | Law genome and mutation operators | planned |
 | E2 | Neutral drift and selection baselines | planned |
 | E3 | Population-level universe reproduction | planned |

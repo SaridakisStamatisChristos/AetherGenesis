@@ -12,7 +12,7 @@ The model is an even square toroidal binary lattice with alternating 2x2 Margolu
 
 ## Status
 
-Campaign A qualified in GitHub Actions run 49423887319. Campaign B implements exhaustive law census, two boundary conditions, single-particle transport, correlation and null tests; CI qualified in runs 49424145116 and 49424138195. Campaign C implements structural measurement, conservative candidate-event detection and paired controls; V8 qualification passed, Node CI pending. Campaigns D–F remain planned. See docs/ROADMAP.md and evidence/foundation.json.
+Campaign A qualified in GitHub Actions run 49423887319. Campaign B implements exhaustive law census, two boundary conditions, single-particle transport, correlation and null tests; CI qualified in runs 49424145116 and 49424138195. Campaign C implements structural measurement, conservative candidate-event detection and paired controls; CI qualified in runs 49424882376 and 49424873915. Campaign D adds exact-density, bounded-memory lineages and checksummed resumable checkpoints; V8 algorithm qualification passed, Node filesystem/replay CI pending. Campaigns E–F remain planned. See docs/ROADMAP.md and evidence/foundation.json.
 
 ## Physics experiments
 
@@ -25,3 +25,12 @@ Outputs exact census and exploratory transport/correlation records. Closed bound
     npm run organization
 
 Measures translation-invariant motifs, exact adjacent-frame links, run-length encoding cost and block variance, and flags apparent-copy events against shuffled controls. See docs/ORGANIZATION.md; no claim of self-replication.
+
+## Inheritance experiments
+
+    npm run inheritance
+    node src/inheritance-cli.mjs start checkpoint.json '{}'
+    node src/inheritance-cli.mjs advance checkpoint.json
+    node src/inheritance-cli.mjs finish checkpoint.json
+
+See docs/INHERITANCE.md for channel assumptions, controls, bootstrap limitations and checkpoint semantics.
