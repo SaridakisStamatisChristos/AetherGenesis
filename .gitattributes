@@ -1,0 +1,2 @@
+# The founding artifact is byte-preserved on every platform.
+archive/** -text

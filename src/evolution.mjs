@@ -1,0 +1,38 @@
+import {rng,makeRule} from "./core.mjs";
+import {exactGrid} from "./inheritance.mjs";
+import {physicsStep} from "./physics.mjs";
+function integer(v,lo,hi,name){if(!Number.isSafeInteger(v)||v<lo||v>hi)throw new RangeError(name);return v;}
+
+function seedFor(...xs){let h=0x9e3779b9;for(const x of xs){h=Math.imul(h^x,0x85ebca6b);h^=h>>>13;h=Math.imul(h,0xc2b2ae35);h^=h>>>16;}return h>>>0;}
+
+function weight(x){return (x&1)+((x>>1)&1)+((x>>2)&1)+((x>>3)&1);}
+
+function validateLaw(r){if(!Array.isArray(r)||r.length!==16||new Set(r).size!==16||r.some((v,i)=>!Number.isInteger(v)||v<0||v>15||weight(v)!==weight(i)))throw new RangeError("invalid law");return r;}
+
+function mutationPairs(){const out=[];for(let i=1;i<15;i++)for(let j=i+1;j<15;j++)if(weight(i)===weight(j))out.push([i,j]);return out;}
+
+function mutate(r,seed){validateLaw(r);const p=mutationPairs(),rand=rng(seed),[i,j]=p[Math.floor(rand()*p.length)],child=r.slice();[child[i],child[j]]=[child[j],child[i]];return {law:child,swap:[i,j]};}
+
+function isCoordinatePermutation(r){validateLaw(r);const p=[1,2,4,8].map(i=>r[i]);for(let m=0;m<16;m++){let out=0;for(let i=0;i<4;i++)if(m&(1<<i))out|=p[i];if(out!==r[m])return false;}return true;}
+
+function hamming(a,b){let d=0;for(let i=0;i<a.length;i++)d+=Number(a[i]!==b[i]);return d;}
+
+function evaluate(rule,worlds,n,steps,stepper){validateLaw(rule);integer(n,2,128,"size");if(n%2)throw new RangeError("even size");integer(steps,1,128,"steps");if(!Array.isArray(worlds)||!worlds.length||worlds.length>64||worlds.length*n*n*steps>10000000)throw new RangeError("world budget");let score=0,agreement=0,activity=0,returns=0,shortRepeats=0;for(const initial of worlds){if(!(initial instanceof Uint8Array)||initial.length!==n*n||initial.some(v=>v>1))throw new RangeError("world");let g=initial,history=[g];const population=g.reduce((a,b)=>a+b,0);for(let t=0;t<steps;t++){const next=stepper(g,n,rule,t%2);if(!(next instanceof Uint8Array)||next.length!==n*n||next.some(v=>v>1)||next.reduce((a,b)=>a+b,0)!==population)throw new Error("physics invariant");const a=n*n-hamming(initial,next),m=hamming(g,next);score+=Math.min(a,4*m);agreement+=a;activity+=m;returns+=Number(a===n*n);if(history.slice(-4).some(v=>hamming(v,next)===0))shortRepeats++;history.push(next);g=next;}}const denom=n*n*steps*worlds.length;return {score,denom,agreement,activity,returns,shortRepeats,coordinatePermutation:isCoordinatePermutation(rule)};}
+
+function normalize(c={}){if(!c||typeof c!=="object"||Array.isArray(c))throw new RangeError("config");const d={size:12,occupied:36,steps:8,population:10,generations:10,tournament:3,trainWorlds:3,testWorlds:4,seed:1};for(const k of Object.keys(c))if(!Object.hasOwn(d,k))throw new RangeError("unknown key "+k);const p={...d,...c};integer(p.size,2,64,"size");if(p.size%2)throw new RangeError("even size");integer(p.occupied,1,p.size*p.size-1,"occupied");integer(p.steps,1,64,"steps");integer(p.population,2,64,"population");integer(p.generations,0,100,"generations");integer(p.tournament,1,p.population,"tournament");integer(p.trainWorlds,1,16,"trainWorlds");integer(p.testWorlds,1,16,"testWorlds");integer(p.seed,0,4294967295,"seed");if(p.size*p.size*p.steps*p.population*(p.generations+1)*(p.trainWorlds+p.testWorlds)*3>30000000)throw new RangeError("work budget");return p;}
+
+function worldSets(c,makeGrid){const trainSeeds=Array.from({length:c.trainWorlds},(_,i)=>seedFor(c.seed,101,i)),testSeeds=Array.from({length:c.testWorlds},(_,i)=>seedFor(c.seed,202,i));if(new Set([...trainSeeds,...testSeeds]).size!==trainSeeds.length+testSeeds.length)throw new Error("seed collision");return {trainSeeds,testSeeds,train:trainSeeds.map(s=>makeGrid(c.size*c.size,c.occupied,s)),test:testSeeds.map(s=>makeGrid(c.size*c.size,c.occupied,s))};}
+
+function winner(scores,indices){let best=indices[0];for(const j of indices.slice(1))if(scores[j].score>scores[best].score)best=j;return best;}
+
+function round(v){return Math.round(v*1e9)/1e9;}
+
+function fraction(q,k){return round(q[k]/q.denom);}
+
+function evolvePopulation(config,deps){const c=normalize(config),{makeGrid,makeRule,stepper}=deps,{trainSeeds,testSeeds,train,test}=worldSets(c,makeGrid);const initial=Array.from({length:c.population},(_,i)=>makeRule(seedFor(c.seed,303,i)));const arms={adaptive:initial.map(r=>r.slice()),neutral:initial.map(r=>r.slice()),random:initial.map(r=>r.slice())};const history=[],final={};for(let gen=0;gen<=c.generations;gen++){for(const mode of ["adaptive","neutral","random"]){const pop=arms[mode],scores=pop.map(r=>evaluate(r,train,c.size,c.steps,stepper)),best=winner(scores,pop.map((_,i)=>i));const row={generation:gen,mode,meanTrain:round(scores.reduce((s,q)=>s+q.score/q.denom,0)/pop.length),bestTrain:fraction(scores[best],"score"),unique:new Set(pop.map(r=>r.join(","))).size,genomes:pop.map(r=>r.slice()),trainScores:scores.map(q=>q.score),offspring:[]};if(gen===c.generations){const heldout=pop.map(r=>evaluate(r,test,c.size,c.steps,stepper)),champion=heldout[best];final[mode]={championIndex:best,law:pop[best],trainScore:fraction(scores[best],"score"),testScore:fraction(champion,"score"),testAgreement:fraction(champion,"agreement"),testActivity:fraction(champion,"activity"),testReturnFraction:round(champion.returns/(c.steps*test.length)),testRepeatFraction:round(champion.shortRepeats/(c.steps*test.length)),coordinatePermutation:champion.coordinatePermutation,meanTest:round(heldout.reduce((s,q)=>s+q.score/q.denom,0)/pop.length),testScores:heldout.map(q=>q.score),testDenominator:champion.denom};}else{arms[mode]=Array.from({length:c.population},(_,i)=>{if(mode==="random"){const seed=seedFor(c.seed,404,gen,i);row.offspring.push({seed});return makeRule(seed);}const rand=rng(seedFor(c.seed,505,gen,i)),candidates=Array.from({length:c.tournament},()=>Math.floor(rand()*c.population)),parent=mode==="adaptive"?winner(scores,candidates):candidates[0],seed=seedFor(c.seed,606,gen,i),child=mutate(pop[parent],seed);row.offspring.push({candidates,parent,seed,swap:child.swap});return child.law;});}history.push(row);}}return {schema:1,config:c,trainSeeds,testSeeds,trainEvaluationsPerArm:c.population*(c.generations+1),testEvaluationsPerArm:c.population,history,final};}
+
+function bootstrap(xs,seed){const rand=rng(seed),v=[];for(let i=0;i<2000;i++){let s=0;for(let j=0;j<xs.length;j++)s+=xs[Math.floor(rand()*xs.length)];v.push(s/xs.length);}v.sort((a,b)=>a-b);return {mean:round(xs.reduce((a,b)=>a+b,0)/xs.length),lower:round(v[49]),upper:round(v[1950]),replicates:xs.length};}
+
+function studyE(deps){const seeds=[701,702,703,704,705,706,707,708],runs=seeds.map(seed=>evolvePopulation({seed},deps));const summary={};for(const mode of ["adaptive","neutral","random"]){const f=runs.map(r=>r.final[mode]);summary[mode]={meanTrainChampion:round(f.reduce((a,b)=>a+b.trainScore,0)/f.length),meanHeldoutChampion:round(f.reduce((a,b)=>a+b.testScore,0)/f.length),meanHeldoutPopulation:round(f.reduce((a,b)=>a+b.meanTest,0)/f.length),meanActivity:round(f.reduce((a,b)=>a+b.testActivity,0)/f.length),meanRepeatFraction:round(f.reduce((a,b)=>a+b.testRepeatFraction,0)/f.length),coordinateChampions:f.filter(x=>x.coordinatePermutation).length};}const contrasts={};for(const mode of ["neutral","random"]){contrasts[mode]={champion:bootstrap(runs.map(r=>r.final.adaptive.testScore-r.final[mode].testScore),seedFor(1,mode.length)),population:bootstrap(runs.map(r=>r.final.adaptive.meanTest-r.final[mode].meanTest),seedFor(2,mode.length))};}return {schema:1,seeds,summary,contrasts,runs};}
+const production={makeGrid:exactGrid,makeRule,stepper:physicsStep};
+export {validateLaw,mutationPairs,mutate,isCoordinatePermutation,evaluate,evolvePopulation,studyE,production,winner,hamming};

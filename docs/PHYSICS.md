@@ -1,0 +1,9 @@
+# Campaign B — finite law census
+
+The admissible law set is the direct product of permutation groups on the Hamming-weight classes of sizes 1,4,6,4,1. Thus there are 4!6!4! = 414720 laws. Independent enumeration visits every mapping exactly once. A law preserves total occupancy because the active blocks partition the updated sites; closed-boundary unmatched sites are identity. Inverting each block at the same phase exactly inverts the step. Reverse phase order inverts a trajectory. This establishes number conservation, not real mass or energy conservation.
+
+D4 equivariance means commuting with all eight square symmetries on local patterns, not full rotational symmetry of spacetime. The census includes involutions, stationary single-particle laws and D4-equivariant laws. The involution count is independently derived as 10*76*10; stationary-single count is 720*24.
+
+Five illustrative laws: identity, diagonal exchange, clockwise rotation, diagonal-pair collision, and rotation with altered collision. The transport experiment tracks an isolated particle with unwrapped periodic displacements (size >=4), four origins and 32 steps. A closed grid leaves unmatched cells fixed; it is not a specular reflection law. Correlation is pairwise covariance and Pearson with explicit undefined values at zero variance, and separate boundary-specific valid pair counts. Eight seeded grids give exploratory means, not confidence intervals or claims of emergent intelligence. Identity is a null control, diagonal exchange is a known ballistic control. No single-particle transport metric establishes interacting-particle diffusion.
+
+Local V8 checks: 355. Full Node CI additionally compares 160 cases against Campaign A's implementation. The full census is exact; pilot outcomes are descriptive only. Campaign A CI: https://github.com/SaridakisStamatisChristos/AetherGenesis/actions/runs/49423887319.

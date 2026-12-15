@@ -1,0 +1,116 @@
+{
+  "environment": "V8 execution",
+  "checks": 355,
+  "report": {
+    "schema": 1,
+    "config": {
+      "size": 16,
+      "steps": 32,
+      "gridSeeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "origins": [
+        0,
+        1,
+        16,
+        17
+      ]
+    },
+    "census": {
+      "count": 414720,
+      "involutions": 7600,
+      "isotropic": 16,
+      "stationarySingles": 17280,
+      "identity": 1
+    },
+    "rows": [
+      {
+        "law": "identity",
+        "boundary": "periodic",
+        "meanSquaredDisplacement": 0,
+        "meanMoves": 0,
+        "meanInitialCovariance": 0.0020198822021484375,
+        "meanFinalCovariance": 0.0020198822021484375
+      },
+      {
+        "law": "identity",
+        "boundary": "closed",
+        "meanSquaredDisplacement": 0,
+        "meanMoves": 0,
+        "meanInitialCovariance": 0.00023220486111111618,
+        "meanFinalCovariance": 0.00023220486111111618
+      },
+      {
+        "law": "diagonal",
+        "boundary": "periodic",
+        "meanSquaredDisplacement": 2048,
+        "meanMoves": 32,
+        "meanInitialCovariance": 0.0020198822021484375,
+        "meanFinalCovariance": 0.0020198822021484375
+      },
+      {
+        "law": "diagonal",
+        "boundary": "closed",
+        "meanSquaredDisplacement": 0,
+        "meanMoves": 23,
+        "meanInitialCovariance": 0.00023220486111111618,
+        "meanFinalCovariance": -0.0009960937499999996
+      },
+      {
+        "law": "rotate",
+        "boundary": "periodic",
+        "meanSquaredDisplacement": 0,
+        "meanMoves": 32,
+        "meanInitialCovariance": 0.0020198822021484375,
+        "meanFinalCovariance": 0.0020198822021484375
+      },
+      {
+        "law": "rotate",
+        "boundary": "closed",
+        "meanSquaredDisplacement": 106.25,
+        "meanMoves": 21.25,
+        "meanInitialCovariance": 0.00023220486111111618,
+        "meanFinalCovariance": -0.0005251736111110995
+      },
+      {
+        "law": "collision",
+        "boundary": "periodic",
+        "meanSquaredDisplacement": 0,
+        "meanMoves": 0,
+        "meanInitialCovariance": 0.0020198822021484375,
+        "meanFinalCovariance": -0.0023746490478515625
+      },
+      {
+        "law": "collision",
+        "boundary": "closed",
+        "meanSquaredDisplacement": 0,
+        "meanMoves": 0,
+        "meanInitialCovariance": 0.00023220486111111618,
+        "meanFinalCovariance": -0.0023719618055555412
+      },
+      {
+        "law": "mixed",
+        "boundary": "periodic",
+        "meanSquaredDisplacement": 0,
+        "meanMoves": 32,
+        "meanInitialCovariance": 0.0020198822021484375,
+        "meanFinalCovariance": -0.0048160552978515625
+      },
+      {
+        "law": "mixed",
+        "boundary": "closed",
+        "meanSquaredDisplacement": 106.25,
+        "meanMoves": 21.25,
+        "meanInitialCovariance": 0.00023220486111111618,
+        "meanFinalCovariance": 0.0067708333333333336
+      }
+    ]
+  }
+}
