@@ -24,16 +24,16 @@ Every gate requires tests, documented assumptions and reproducible evidence. No 
 | D3 | Exactly density-matched and randomized controls | CI verified (Campaign D) |
 | D4 | Multi-seed lineage experiments | CI verified (Campaign D) |
 | D5 | Inheritance effects and uncertainty analysis | CI verified (Campaign D) |
-| E1 | Law genome and mutation operators | V8 verified; CI pending |
-| E2 | Neutral drift and selection baselines | V8 verified; CI pending |
-| E3 | Population-level universe reproduction | V8 verified; CI pending |
-| E4 | Fitness leakage and metric gaming audits | V8 verified; CI pending |
-| E5 | Meta-evolution qualification | V8 verified; CI pending |
-| F1 | Information transfer and causal perturbation | planned |
-| F2 | Memory and prediction operational tests | planned |
-| F3 | Held-out environments and generalization | planned |
-| F4 | Independent replication and negative results | planned |
-| F5 | Release qualification, documentation and reproducibility | planned |
+| E1 | Law genome and mutation operators | CI verified (Campaign E) |
+| E2 | Neutral drift and selection baselines | CI verified (Campaign E) |
+| E3 | Population-level universe reproduction | CI verified (Campaign E) |
+| E4 | Fitness leakage and metric gaming audits | CI verified (Campaign E) |
+| E5 | Meta-evolution qualification | CI verified (Campaign E) |
+| F1 | Information transfer and causal perturbation | implemented; V8 experiments passed; release CI pending |
+| F2 | Memory and prediction operational tests | implemented; V8 experiments passed; release CI pending |
+| F3 | Held-out environments and generalization | implemented; V8 experiments passed; release CI pending |
+| F4 | Independent replication and negative results | implemented; V8 experiments passed; release CI pending |
+| F5 | Release qualification, documentation and reproducibility | implemented; V8 experiments passed; release CI pending |
 
 ## Research guardrails
 - A finite lattice does not model creation from literal nothing. Initial bits and local transition laws are explicit assumptions.

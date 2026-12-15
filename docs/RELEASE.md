@@ -1,0 +1,9 @@
+# v1.0.0-rc.1 qualification
+
+Scope: a bounded, reversible binary-universe research laboratory; not a scientific demonstration of physical cosmogenesis, self-reproduction, consciousness or AGI. All A–F implementation gates are represented in docs/ROADMAP.md. CI for A–E succeeded; F and archive-wide replay require successful exact-head Windows/Ubuntu Node 22/24 matrix. No merge, tag, or public package publication authorized here. Package remains private; no license selected by this campaign.
+
+Reproduce: install Node >=22, clone the research branch, run npm test (no dependencies). npm run experiment, physics, organization, inheritance, evolution, information execute respective studies. The historical A pilot can vary density; use D for exact-density comparisons. C copy events are candidates only. D uses bounded public-mask payload, not measured mutual information. E uses a researcher-defined objective and final-generation random baseline, with a known metric-gaming counterexample. F uses external probes, not agents. No spontaneous life or cognition established. 
+
+All previous evidence is retained unchanged. F adds archive SHA-256/Git-blob verification and exact replay of A and B evidence; C–F suites already replay their own reports. CI matrix and tests are not a formal proof or independent peer review. Local filesystem checkpoints assume a single writer and do not guarantee power-loss metadata durability. Future work: independent research replication, alternative law families, causal replication assays, stronger fitness baselines, richer environment and observation models. Archive is preserved exactly.
+
+Release gate: only promote after exact-head CI success, review remaining limitations and receive merge/release authorization. Current state: implementation complete; release qualification pending.

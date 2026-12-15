@@ -1,0 +1,14 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {createHash} from "node:crypto";
+import {runExperiment} from "../src/core.mjs";
+import {experiment} from "../src/physics.mjs";
+const read=p=>JSON.parse(readFileSync(new URL("../"+p,import.meta.url),"utf8"));
+const bytes=readFileSync(new URL("../archive/From Nothing to Everything_ Self-Creating Reality.html",import.meta.url));
+assert.equal(bytes.length,17346);
+assert.equal(createHash("sha256").update(bytes).digest("hex"),"cac6b04986b00eff28b5236185b6cdda0eb9f600abba97dd5df9401cb676b508");
+assert.equal(createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex"),"0d28ca9aa408960ed6ad702d6f841153d3ae49f6");
+const a=read("evidence/foundation.json").report;assert.deepEqual(runExperiment(a.config),a);
+assert.deepEqual(experiment(),read("evidence/physics.json").report);
+assert.equal(read("package.json").version,"1.0.0-rc.1");
+console.log(JSON.stringify({releaseChecks:6}));
