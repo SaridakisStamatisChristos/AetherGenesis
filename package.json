@@ -7,10 +7,11 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node test/qualification.mjs && node test/physics.mjs && node test/organization.mjs && node test/inheritance.mjs",
+    "test": "node test/qualification.mjs && node test/physics.mjs && node test/organization.mjs && node test/inheritance.mjs && node test/evolution.mjs",
     "experiment": "node src/cli.mjs",
     "physics": "node src/physics-cli.mjs",
     "organization": "node src/organization-cli.mjs",
-    "inheritance": "node src/inheritance-cli.mjs study"
+    "inheritance": "node src/inheritance-cli.mjs study",
+    "evolution": "node src/evolution-cli.mjs"
   }
 }

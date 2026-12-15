@@ -19,16 +19,16 @@ Every gate requires tests, documented assumptions and reproducible evidence. No 
 | C3 | Compression and multiscale observables | CI verified (Campaign C) |
 | C4 | Replication detection with shuffled controls | CI verified (Campaign C) |
 | C5 | Self-organization qualification | CI verified (Campaign C) |
-| D1 | Versioned durable universe checkpoints | implemented; V8 algorithm checks passed; Node CI pending |
-| D2 | Information-budget constrained inheritance | implemented; V8 algorithm checks passed; Node CI pending |
-| D3 | Exactly density-matched and randomized controls | implemented; V8 algorithm checks passed; Node CI pending |
-| D4 | Multi-seed lineage experiments | implemented; V8 algorithm checks passed; Node CI pending |
-| D5 | Inheritance effects and uncertainty analysis | implemented; V8 algorithm checks passed; Node CI pending |
-| E1 | Law genome and mutation operators | planned |
-| E2 | Neutral drift and selection baselines | planned |
-| E3 | Population-level universe reproduction | planned |
-| E4 | Fitness leakage and metric gaming audits | planned |
-| E5 | Meta-evolution qualification | planned |
+| D1 | Versioned durable universe checkpoints | CI verified (Campaign D) |
+| D2 | Information-budget constrained inheritance | CI verified (Campaign D) |
+| D3 | Exactly density-matched and randomized controls | CI verified (Campaign D) |
+| D4 | Multi-seed lineage experiments | CI verified (Campaign D) |
+| D5 | Inheritance effects and uncertainty analysis | CI verified (Campaign D) |
+| E1 | Law genome and mutation operators | V8 verified; CI pending |
+| E2 | Neutral drift and selection baselines | V8 verified; CI pending |
+| E3 | Population-level universe reproduction | V8 verified; CI pending |
+| E4 | Fitness leakage and metric gaming audits | V8 verified; CI pending |
+| E5 | Meta-evolution qualification | V8 verified; CI pending |
 | F1 | Information transfer and causal perturbation | planned |
 | F2 | Memory and prediction operational tests | planned |
 | F3 | Held-out environments and generalization | planned |
