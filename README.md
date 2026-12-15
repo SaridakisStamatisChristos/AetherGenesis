@@ -12,7 +12,7 @@ The model is an even square toroidal binary lattice with alternating 2x2 Margolu
 
 ## Status
 
-Campaign A qualified in GitHub Actions run 49423887319. Campaign B implements exhaustive law census, two boundary conditions, single-particle transport, correlation and null tests; CI qualified in runs 49424145116 and 49424138195. Campaign C implements structural measurement, conservative candidate-event detection and paired controls; CI qualified in runs 49424882376 and 49424873915. Campaign D adds exact-density, bounded-memory lineages and checksummed resumable checkpoints; CI qualified in runs 49443771017 and 49443764922. Campaign E evolves conservative law genomes against neutral drift and random search under equal budgets, records ancestry and evaluates train-selected champions on held-out worlds; CI qualified in runs 49444203331 and 49444197880. Campaign F adds paired causal perturbations, finite-window readouts, external learned local predictors and held-out environment tests. All six campaigns implemented; release CI pending. See docs/ROADMAP.md and evidence/foundation.json.
+Campaign A qualified in GitHub Actions run 49423887319. Campaign B implements exhaustive law census, two boundary conditions, single-particle transport, correlation and null tests; CI qualified in runs 49424145116 and 49424138195. Campaign C implements structural measurement, conservative candidate-event detection and paired controls; CI qualified in runs 49424882376 and 49424873915. Campaign D adds exact-density, bounded-memory lineages and checksummed resumable checkpoints; CI qualified in runs 49443771017 and 49443764922. Campaign E evolves conservative law genomes against neutral drift and random search under equal budgets, records ancestry and evaluates train-selected champions on held-out worlds; CI qualified in runs 49444203331 and 49444197880. Campaign F adds paired causal perturbations, finite-window readouts, external learned local predictors and held-out environment tests. All six campaigns implemented and qualified at research checkpoint 64436a4ea68a5a03e1cca1ad2a0dd31d670b7044 (push run 49481446857 and PR run 49481452734). The versioned release is gated by fresh CI on the release commit and merged main. See docs/ROADMAP.md and evidence/foundation.json.
 
 ## Physics experiments
 
@@ -46,4 +46,8 @@ See docs/EVOLUTION.md for the explicit optimization objective, mutation graph, e
     npm run information
     npm run verify
 
-The readouts and predictors are external research instruments, not autonomous agents inside the lattice. See docs/INFORMATION.md and docs/RELEASE.md. Version 1.0.0-rc.1 is a research release candidate, not an intelligence or physical-cosmology claim.
+The readouts and predictors are external research instruments, not autonomous agents inside the lattice. See docs/INFORMATION.md and docs/RELEASE.md. Version 1.0.0 is a research software milestone, not an intelligence or physical-cosmology claim.
+
+## License
+
+MIT. See [LICENSE](LICENSE). The package is private for npm publication; the GitHub source release is open source.

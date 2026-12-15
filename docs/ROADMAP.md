@@ -29,11 +29,13 @@ Every gate requires tests, documented assumptions and reproducible evidence. No 
 | E3 | Population-level universe reproduction | CI verified (Campaign E) |
 | E4 | Fitness leakage and metric gaming audits | CI verified (Campaign E) |
 | E5 | Meta-evolution qualification | CI verified (Campaign E) |
-| F1 | Information transfer and causal perturbation | implemented; V8 experiments passed; release CI pending |
-| F2 | Memory and prediction operational tests | implemented; V8 experiments passed; release CI pending |
-| F3 | Held-out environments and generalization | implemented; V8 experiments passed; release CI pending |
-| F4 | Independent replication and negative results | implemented; V8 experiments passed; release CI pending |
-| F5 | Release qualification, documentation and reproducibility | implemented; V8 experiments passed; release CI pending |
+| F1 | Information transfer and causal perturbation | CI verified (Campaign F, checkpoint 64436a4) |
+| F2 | Memory and prediction operational tests | CI verified (Campaign F, checkpoint 64436a4) |
+| F3 | Held-out environments and generalization | CI verified (Campaign F, checkpoint 64436a4) |
+| F4 | Independent replication and negative results | CI verified (Campaign F, checkpoint 64436a4) |
+| F5 | Release qualification, documentation and reproducibility | CI verified (Campaign F, checkpoint 64436a4) |
+
+Release metadata changes require a fresh exact-head CI pass before merge and a fresh main-branch qualification before publication.
 
 ## Research guardrails
 - A finite lattice does not model creation from literal nothing. Initial bits and local transition laws are explicit assumptions.

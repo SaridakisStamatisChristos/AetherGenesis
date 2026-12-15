@@ -10,5 +10,7 @@ assert.equal(createHash("sha256").update(bytes).digest("hex"),"cac6b04986b00eff2
 assert.equal(createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex"),"0d28ca9aa408960ed6ad702d6f841153d3ae49f6");
 const a=read("evidence/foundation.json").report;assert.deepEqual(runExperiment(a.config),a);
 assert.deepEqual(experiment(),read("evidence/physics.json").report);
-assert.equal(read("package.json").version,"1.0.0-rc.1");
-console.log(JSON.stringify({releaseChecks:6}));
+assert.equal(read("package.json").version,"1.0.0");
+assert.equal(read("package.json").license,"MIT");
+assert.match(readFileSync(new URL("../LICENSE",import.meta.url),"utf8"),/^MIT License\r?\n/);
+console.log(JSON.stringify({releaseChecks:8}));
